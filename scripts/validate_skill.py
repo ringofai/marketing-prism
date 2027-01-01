@@ -67,15 +67,13 @@ def check_json_files() -> list[str]:
 
 def check_assets_and_scripts() -> list[str]:
     errors: list[str] = []
-    import xml.etree.ElementTree as ET
-    svgs = sorted((ROOT / "assets").glob("*.svg"))
-    if not svgs:
-        errors.append("Missing SVG visual assets in assets/.")
-    for svg in svgs:
-        try:
-            ET.parse(svg)
-        except ET.ParseError as exc:
-            errors.append(f"Invalid SVG XML in {svg.relative_to(ROOT)}: {exc}")
+    pngs = sorted((ROOT / "assets").glob("*.png"))
+    if not pngs:
+        errors.append("Missing PNG visual assets in assets/.")
+    for png in pngs:
+        data = png.read_bytes()
+        if len(data) < 1024 or not data.startswith(b"\x89PNG\r\n\x1a\n"):
+            errors.append(f"Invalid PNG asset in {png.relative_to(ROOT)}.")
     rc_card = subprocess.call(
         [sys.executable, str(ROOT / "scripts/render_card.py"), "--demo", "-o", "/tmp/mp-demo-card.html"],
         stdout=subprocess.DEVNULL,

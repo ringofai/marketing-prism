@@ -1,43 +1,43 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Marketing Prism v3.0 — Stop polishing dead ideas." width="100%">
+  <img src="./assets/hero-banner.png" alt="Marketing Prism v3.0 — Most AI cheers on bad ideas. Ours kills them first." width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml"><img src="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg" alt="Validate Skill"></a>
-  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.0.0-blue" alt="Version 3.0.0"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
-  <a href="#token-efficiency-built-for-weekly-use"><img src="https://img.shields.io/badge/quick_mode-~1.4K_input_tokens-brightgreen" alt="Token Budget"></a>
+  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.0.0-11110F" alt="Version 3.0.0"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F6B43" alt="MIT License"></a>
+  <a href="#token-efficiency-built-for-weekly-use"><img src="https://img.shields.io/badge/quick_mode-~1.4K_input_tokens-C9301A" alt="Token Budget"></a>
 </p>
 
 <p align="center">
-  <strong>Stop asking AI to polish weak marketing ideas.</strong><br>
-  Run any launch, pricing, positioning, or post through a hard-gated state machine that <strong>mutates weak pitches, catches real-world vetoes, protects bold edge — or tells you to <code>ABORT</code></strong> — in <strong>~1.4K input tokens</strong>.
+  <strong>Most AI cheers on bad ideas. Ours kills them first.</strong><br>
+  Stress-test any launch, price, or pitch before you spend a dollar. <strong>Keep the bold edge.</strong> Fix what's broken. Walk away from what's dead — in <strong>~1.4K input tokens</strong>.
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/before-after.svg" alt="Vanilla AI vs Flat Checklist vs Marketing Prism v3.0" width="100%">
+  <img src="./assets/three-ais-proof.png" alt="Three AIs walk into a launch meeting: The Yes-Man vs The Risk Lawyer vs Marketing Prism" width="100%">
 </p>
 
 ---
 
-## 4 Reasons to Install (Unique Among Marketing Skills)
+## 4 Reasons to Install
 
-1. **A real Idea Forge — mutates or kills, not a flat checklist.** Fails an idea at a gate? Cosmetic word-tweaks are **banned**. It forces a structural mutation (*Invert / Subtract / Transplant*), runs a **Regression Lock**, or outputs **`ABORT`** after 2 bounces.
-2. **Backtested on 7 global brands — keeps edge, kills \$1.75B waste.** Preserves parody & polarizing swings (*Liquid Death, Red Bull Stratos*) via **`PASS (Edge)`** while killing blocked sharing, fake scarcity, and unvalidated spend (*Quibi*).
-3. **Catches invisible vetoes *before* you write copy.** Checks buyer vs. end-user, InfoSec/procurement, compliance lag, distributor margin, platform ban rules, rebate flippers, and **portfolio hypocrisy**—with **cycle-matched test clocks** (48h digital · pre-MOQ retail · 30/90d B2B/regulated · stage-gate stunts).
-4. **Zero-BS honesty + CI-enforced low tokens.** Missing data stays **`MISSING`**. AI takes stay **`Simulated`**. Every run ends with a **`Next-Campaign Hook`** so Campaign 1 compounds into Campaign 2—at **~1.4K input tokens** in `quick` mode.
+1. **Rebuilds or kills — never just comments.** If an idea fails a question, softer wording is **banned**. It forces a real rebuild (*Flip it · Cut the friction · Steal outside marketing*), re-checks earlier steps, or tells you to **walk away (`ABORT`)** after two strikes.
+2. **Backtested on 7 global brands — keeps edge, kills \$1.75B waste.** Protects parody & bold swings (*Liquid Death, Red Bull Stratos*) via **`PASS (Edge)`** while killing blocked sharing, fake urgency, and unvalidated spend (*Quibi*).
+3. **Catches invisible vetoes *before* you write copy.** Legal, margin, IT/InfoSec, distributor conflict, platform ban rules, rebate flippers, blocked clip sharing, and **portfolio hypocrisy**—matched to your real test clock (48h digital · pre-MOQ retail · 30/90d B2B/regulated · stage-gate stunts).
+4. **Honest & light enough to use every week.** Missing data stays **`MISSING`**. AI takes stay **`Simulated`**. Ends every run with a **`Next-Campaign Hook`**—at **~1.4K input tokens** in `quick` mode.
 
 ---
 
-## How the Machine Works
+## How It Works
 
 <p align="center">
-  <img src="./assets/state-machine.svg" alt="Marketing Prism v3.0 State Machine: G1 Switching Force -> G2 Chain Veto -> G3 Believability -> G4 Beige & Edge with 2-Bounce Mutation Loop and Regression Lock" width="100%">
+  <img src="./assets/how-it-works.png" alt="Four hard questions. Two chances to rebuild. Ship it or walk away." width="100%">
 </p>
 
-*(Prosecutor & Mutator briefs live inside `references/functional-seats.md`, so they sharpen execution without bloating your README or context window.)*
+*(Sharp internal critic & rebuild prompts live inside `references/functional-seats.md` so they power every run without cluttering your context window.)*
 
 ---
 
