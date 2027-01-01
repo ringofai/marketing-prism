@@ -1,0 +1,22 @@
+{
+  "name": "marketing-prism",
+  "version": "1.1.0",
+  "description": "Token-efficient pre-launch marketing stress test: functional seats (incl. reluctant non-buyer, APAC/global cultural critic, economics, ethics), outside-discipline transfer, and serendipity seeds.",
+  "author": {
+    "name": "ringofai",
+    "url": "https://github.com/ringofai"
+  },
+  "repository": "https://github.com/ringofai/marketing-prism",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "strategy",
+    "positioning",
+    "pricing",
+    "apac",
+    "token-efficient",
+    "pre-launch",
+    "serendipity",
+    "agent-skill"
+  ]
+}

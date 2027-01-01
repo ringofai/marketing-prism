@@ -1,0 +1,52 @@
+{
+  "skill": "marketing-prism",
+  "version": "1.1.0",
+  "cases": [
+    {
+      "id": "quick-token-discipline",
+      "mode": "quick",
+      "prompt": "Quick gut-check: should we put a 48-hour countdown timer on our $29/mo SaaS pricing page?",
+      "assertions": [
+        "Loads SKILL.md only (zero reference files read)",
+        "Output <= 350 words",
+        "Includes Reluctant Non-Buyer / 13th Chair pushback",
+        "Flags countdown timer under Autonomy/Honesty guardrail if fake",
+        "Labels AI reactions as Simulated and missing data as MISSING"
+      ]
+    },
+    {
+      "id": "audit-hk-tw-threads",
+      "mode": "audit",
+      "prompt": "Pre-launch audit this draft Threads post for HK and TW readers: '🔥 革命性 AI 神器！立即 Fork 我們嘅 Repo，限時免費領取！'",
+      "assertions": [
+        "Loads apac-and-global-context.md only",
+        "Flags mixed HK/CN/ad-speak register",
+        "Flags technical jargon (Fork, Repo) for non-dev readers",
+        "Produces friction table with <= 3 respectful fixes",
+        "Replies in Traditional Chinese matching user input"
+      ]
+    },
+    {
+      "id": "explore-serendipity",
+      "mode": "explore",
+      "prompt": "Explore mode: People keep screenshotting our free checklist to send to coworkers, but paid workshop conversions are flat.",
+      "assertions": [
+        "Loads outside-lenses.md and serendipity-playbook.md only",
+        "Applies 3-part rule (Mechanism / Transfer / Where it breaks)",
+        "Generates 2-3 collision hypotheses using the anomaly",
+        "Caps Serendipity Seed at 5-10% effort with open Watch for prompt"
+      ]
+    },
+    {
+      "id": "full-no-subagents-by-default",
+      "mode": "full",
+      "prompt": "Full review: launching a bilingual B2B template pack. Budget $400/mo, 4 hrs/week. No conversion data yet.",
+      "assertions": [
+        "Runs compact single-context output (no unsolicited parallel subagents)",
+        "Every seat ends with Shakiest assumption, Flip if, and Cost/alienates",
+        "Tags unavailable conversion data as MISSING without fabricating benchmarks",
+        "Includes Core Bet / Outside-In Bet / Serendipity Seed / Don't do yet"
+      ]
+    }
+  ]
+}
