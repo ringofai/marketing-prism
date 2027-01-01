@@ -6,7 +6,7 @@
   <a href="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml"><img src="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg" alt="Validate Skill"></a>
   <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.2.1-11110F" alt="Version 3.2.1"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F6B43" alt="MIT License"></a>
-  <a href="#token-efficiency-input--output-honesty"><img src="https://img.shields.io/badge/quick_mode-~1.2K_in_%2F_~1.6K_total_tok-C9301A" alt="Token Budget"></a>
+  <a href="#token-efficiency-input--output-honesty"><img src="https://img.shields.io/badge/quick_mode-~1.3K_in_%2F_~1.7K_total_tok-C9301A" alt="Token Budget"></a>
 </p>
 
 <p align="center">
@@ -17,9 +17,14 @@
 
 ---
 
-## Try It Right Now (No Terminal, No GitHub Needed)
+## Try It Right Now
 
-Paste this into **ChatGPT, Claude, or Gemini** before your next launch, pricing tweak, or cold email:
+<p align="center">
+  <img src="./assets/try-it-now.png" alt="Paste once. Get the blunt truth. 3 simple steps inside ChatGPT, Claude, or Gemini." width="100%">
+</p>
+
+<details>
+<summary><b>Click to copy the plain-English prompt (no terminal, no GitHub needed)</b></summary>
 
 ```text
 Be brutally honest before I spend money or send this. Don't cheerlead, don't soften weak ideas, and never invent stats (label missing numbers [MISSING] and AI reactions [Simulated]).
@@ -35,89 +40,23 @@ Bottom Line (SHIP / MUTATED / GATED / ABORT) · 4 Checks · What Changed (max 2 
 
 My idea: [paste your launch, pricing, or draft here]
 ```
-
-*(Want the full 100-check bank and 0-token P&amp;L math calculators in **Claude Projects** or **Custom GPTs**? Download the ZIP below, extract it, and upload `SKILL.md` + `references/100-checks-bank.md` to Project Knowledge / GPT Files.)*
+</details>
 
 ---
 
-## Real Output (100% Unedited Receipts — Not Just Posters)
+## Real Output
 
-### 1. Solo Micro-SaaS Roast (`quick` mode — ~1,254 in + ~419 out ≈ **~1.7K total tokens**)
-> **Prompt:** *"We built a \$29/mo solo workflow app. Should we add a 48-hour countdown timer and drop our free tier to boost upgrades? Budget: \$300/mo, 5 hrs/week."*
+<p align="center">
+  <img src="./assets/real-output-receipts.png" alt="What it actually catches — solo SaaS roast and zero-token DTC, SaaS, and A/B test-size math." width="100%">
+</p>
 
-```text
-1. Bottom Line
-MUTATED · Conversion · 48h clock blocked (MISSING traffic).
-Don’t add a timer or kill the free tier—both punish strangers before trust.
-Keep one free workflow forever and charge at #2.
-
-2. Gate Walk-Through
-- G1 Demand (KILL): Killing free removes the safe exit from spreadsheets.
-- G2 Pipe/Veto (GATED): Timer without expiry proof risks ad/law flags;
-  $300/mo and 5h/wk starve cold ads.
-- G3 Proof (KILL): No 48h proof; "free" into a ticking wall breaks honesty.
-- G4 Edge (KILL): Fake scarcity = FAIL; five rivals use clocks.
-
-3. What Changed
-Timer + no free tier -> Subtract/Invert: Delete timer; 1 workflow free forever,
-$29/mo at #2, 1-click export. -> Re-check: G1 cleared; G2 timer removed
-(real deadlines stay GATED); G3 matched words; G4 PASS (Edge).
-
-4. Action Plan
-- Winning Move (80%): "No clock, no card. 1 workflow free forever; $29/mo at #2."
-  Mobile visual hook: Phone clip—thumb drops a messy list into 1 flow, taps Export, no banner.
-- Luck Seed (10%): One teardown exposing fake SaaS timers. Watch: link DMs.
-- Next Hook: "If #1 earns #2, pay $29. Otherwise free."
-- Stop/Skip (2): Fake timers; cold $300/mo ads.
-- Test + Kill Signal: 14 days on current signups (upgrade rate MISSING, Simulated bar). Kill below 2%.
-
-5. What to Ask Next
-- Monthly visitors, free users, and upgrade rate?
-- Which action proves real adoption?
-- Share your export screen and #2 paywall?
-
-Simulated = AI take, not WTP · MISSING = unprovided data · GATED = awaits real artifact.
-```
-*All worked receipts:* **[Solo SaaS (`quick`)](./examples/saas-pricing-before-after.md)** · **[Risky Cold Brew Kept Bold (`full` — keeps *"Sleep Is For Interns"*)](./examples/risky-creative-kept-bold.md)** · **[B2B Agency CFO & InfoSec (`nightshift` — stays `GATED`)](./examples/b2b-cfo-infosec-audit.md)** · **[Multilingual Launch (`audit`)](./examples/hk-tw-threads-launch-audit.md)**
-
-### 2. Zero-Token Math (Reconciled to the Penny — 0 LLM Tokens)
-```bash
-python3 scripts/unit_math.py --demo
-```
-```text
-UNIT MATH VERDICT: [KILL] — Stacked discount (55.0% additive) goes cash-negative (-$2.15/order).
-(CM2 = CM1 - Ship+3PL - Fees - ReturnDrag · restockable=0%, rev-ship=$5.50)
-
-| Tier | Net Rev | CM1 | Ship+3PL | Fees | Return Drag | CM2 (Ord 1) | BE CPA (Ord 1) | BE ROAS |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Full Price | $39.00 | $31.50 | $8.25 | $5.33 | $2.67 | $15.25 | $15.25 | 2.56x |
-| Single (30% off) | $27.30 | $19.80 | $8.25 | $3.82 | $1.97 | $5.76 | $5.76 | 4.74x |
-| Stacked (55.0% add) | $17.55 | $10.05 | $8.25 | $2.56 | $1.38 | -$2.15 | $0.00 | NEG (never) |
-
-Cash locked pre-proof: $115,000.00 (MOQ $75,000.00 + Ads $40,000.00)
-Units to recover ads (single / stacked): 6,945 / NEVER (loss/unit)
-Units to recover MOQ + ads (single promo): 19,966
-```
-```bash
-python3 scripts/unit_math.py --demo-saas
-```
-```text
-SAAS MATH VERDICT: [CLEAR] — 29.00/mo plan (87.4% CM after COGS & Stripe)
-- Monthly CM / paid customer: $25.36 (COGS $2.50 + Stripe $1.14)
-- Free-tier drag: 24.0 free users / paid = $8.40 subsidy per paid signup
-- Avg lifetime: 16.7 mo -> Net LTV: $414.25
-- Max CAC for 6-mo payback (net of free subsidy): $143.75
-```
-```bash
-python3 scripts/test_size.py --demo
-```
-```text
-TEST SIZING (2.50% -> 3.12%, +25% rel lift, 2 variants, adj_alpha=0.05, 80% power)
-- Landing-page views needed: 10,984 / variant (21,968 total LPV, ~618 total conversions)
-- Paid clicks needed (@ 85% click->LPV): 25,845 clicks
-- Min paid traffic cost @ $1.40 CPC: $36,183.00 (excludes ad-platform learning phase)
-- Min duration @ 400 LPV/day: 55d statistical -> 55d practical (meets >=7d day-of-week floor)
-```
+<p align="center">
+  <strong>Full unedited transcripts:</strong>
+  <a href="./examples/saas-pricing-before-after.md">Solo SaaS (<code>quick</code>)</a> ·
+  <a href="./examples/risky-creative-kept-bold.md">Risky Cold Brew Kept Bold (<code>full</code>)</a> ·
+  <a href="./examples/b2b-cfo-infosec-audit.md">B2B CFO &amp; InfoSec (<code>nightshift</code>)</a> ·
+  <a href="./examples/hk-tw-threads-launch-audit.md">Multilingual Launch (<code>audit</code>)</a>
+</p>
 
 ---
 
