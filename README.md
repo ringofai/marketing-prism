@@ -44,23 +44,30 @@ Most multi-persona skills stuff every dossier into context and spawn parallel ag
 
 | Mode | Use When | Files Loaded | Est. Input Tokens | Output Cap |
 | :--- | :--- | :--- | :---: | :---: |
-| **`quick`** | Fast sanity check / gut-check | `SKILL.md` only | **~1.2K** | ≤ 300 words |
-| **`audit`** *(EN)* | Draft copy, landing page, screenshot | `SKILL.md` only | **~1.2K** | Table + rewrites |
-| **`audit`** *(localized)* | Regional / non-English tone & jargon | `SKILL.md` + 1 ref | **~1.7K** | Table + rewrites |
-| **`explore`** | Stuck in a rut, fresh angles, anomalies | `SKILL.md` + 2 refs | **~2.0K** | 2–3 plays + 1 seed |
-| **`full`** *(default)* | Real launch, pricing, or positioning call | `SKILL.md` + 2 refs | **~2.4K** | ≤ 600 words |
-| **`deep`** *(opt-in)* | High-stakes one-way door (multi-agent) | All refs + optional subagents | **~3.7K+** | Full memo |
+| **`quick`** | Fast sanity check / gut-check | `SKILL.md` only | **~1.3K** | ≤ 300 words |
+| **`audit`** *(EN)* | Draft copy, landing page, screenshot | `SKILL.md` only | **~1.3K** | Table + rewrites |
+| **`audit`** *(localized)* | Regional / non-English tone & jargon | `SKILL.md` + 1 ref | **~1.9K** | Table + rewrites |
+| **`explore`** | Stuck in a rut, fresh angles, anomalies | `SKILL.md` + 2 refs | **~2.2K** | 2–3 plays + 1 seed |
+| **`full`** *(default)* | Real launch, pricing, or positioning call | `SKILL.md` + 2 refs | **~2.6K** | ≤ 600 words |
+| **`deep`** *(opt-in)* | High-stakes one-way door (multi-agent) | All refs + optional subagents | **~3.9K+** | Full memo |
 
 Check anytime locally (0 AI tokens): `python3 scripts/token_budget.py`
 
 ---
 
-## Install (4 Paths — CLI to Browser)
+## Install (Any Major Agent — CLI to Browser)
 
-### 1. Universal CLI (`npx skills` — Claude Code, Codex, Cursor, Gemini CLI)
-```bash
-npx skills add ringofai/marketing-prism
-```
+### 1. Universal CLI (`npx skills` — Open `SKILL.md` Standard)
+
+| Agent | Install Command |
+| :--- | :--- |
+| **Auto-detect / Claude Code** | `npx skills add ringofai/marketing-prism` |
+| **Cursor** | `npx skills add ringofai/marketing-prism -a cursor` |
+| **Gemini CLI** | `npx skills add ringofai/marketing-prism -a gemini-cli` |
+| **Antigravity (CLI & IDE)** | `npx skills add ringofai/marketing-prism -a antigravity` |
+| **Codex CLI** | `npx skills add ringofai/marketing-prism -a codex` |
+
+Also compatible with **OpenClaw**, **GitHub Copilot**, **Windsurf**, and **OpenCode** via the open `SKILL.md` format (copy this folder into your agent's skills directory).
 
 ### 2. Claude Code Plugin
 ```text
@@ -69,7 +76,7 @@ npx skills add ringofai/marketing-prism
 ```
 
 ### 3. Download ZIP (Claude Web / Desktop — No Terminal Needed)
-Download **[marketing-prism-v1.2.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v1.2.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
+Download **[marketing-prism-v1.3.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v1.3.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
 
 ### 4. Zero-Install Copy-Paste Prompt (ChatGPT / Claude / Gemini Web)
 
@@ -78,8 +85,9 @@ Download **[marketing-prism-v1.2.0.zip](https://github.com/ringofai/marketing-pr
 
 ```text
 Act as Marketing Prism (quick mode, ≤300 words). Write like a blunt, experienced
-marketer—no polite warm-up, no textbook jargon. Label AI buyer/critic takes
-[Simulated] and missing data [MISSING].
+marketer—no polite warm-up, no textbook jargon. Pick track first:
+[Conversion] or [Brand/Asymmetric]. Label AI buyer/critic takes [Simulated]
+and missing data [MISSING].
 
 Context:
 - Decision: [what you're deciding or launching]
@@ -88,11 +96,12 @@ Context:
 - Constraints: [budget, hours/week, red lines]
 
 Output:
-1. Verdict First (2 lines): what works vs. the #1 thing killing results.
+1. Verdict + Track (2 lines): what works vs. the #1 thing killing results.
 2. Strategist (2 lines) + Risky bet / Wrong if / Who bounces.
-3. Non-Buyer / "13th Chair" (2 lines): why I closed the tab & what I used instead.
-4. Guardrail Check: Pass / Flag / Fail on honesty, autonomy, tone, sustainability (+ rewrite if Flag/Fail).
-5. Ship Next: 1 main fix + 1 cheapest 48h test + 1 tiny 5%-effort luck seed ("Watch:").
+3. Non-Buyer / "13th Chair" (2 lines): broken offer, or just not the tribe? What I used instead.
+4. Guardrail Check: Pass / Pass (Edge) / Flag / Fail on honesty, autonomy, tone, sustainability.
+   (Never sanitize obvious parody/humor; Beige Check: if a rival could steal your rewrite, redo it.)
+5. Ship Next: 1 main fix + 1 track-matched test + 1 tiny 5%-effort luck seed ("Watch:").
 ```
 </details>
 
@@ -105,7 +114,7 @@ The skill automatically replies in the user's language and includes an on-demand
 
 ```text
 marketing-prism/
-├── SKILL.md                         # Lean v1.2 router (~1.2K tokens)
+├── SKILL.md                         # Lean v1.3 router (~1.3K tokens)
 ├── references/                      # Progressive-disclosure lookup tables
 │   ├── functional-seats.md
 │   ├── outside-lenses.md
