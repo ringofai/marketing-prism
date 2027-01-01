@@ -25,8 +25,8 @@
 ## 4 Reasons to Install
 
 1. **Rebuilds or kills — never just comments.** If an idea fails a question, softer wording is **banned**. It forces a real rebuild (*Flip it · Cut the friction · Steal outside marketing*), re-checks earlier steps, or tells you to **walk away (`ABORT`)** after two strikes.
-2. **Backtested on 7 global brands — keeps edge, kills \$1.75B waste.** Protects parody & bold swings (*Liquid Death, Red Bull Stratos*) via **`PASS (Edge)`** while killing blocked sharing, fake urgency, and unvalidated spend (*Quibi*).
-3. **Catches invisible vetoes *before* you write copy.** Legal, margin, IT/InfoSec, distributor conflict, platform ban rules, rebate flippers, blocked clip sharing, and **portfolio hypocrisy**—matched to your real test clock (48h digital · pre-MOQ retail · 30/90d B2B/regulated · stage-gate stunts).
+2. **Keeps bold edge while killing expensive waste.** Separates *harmless humor & standout voice* (**`PASS (Edge)`**) from *real risk* (fake scarcity, blocked sharing, unvalidated spend, portfolio hypocrisy).
+3. **Catches invisible vetoes *before* you write copy.** Legal, margin, IT/InfoSec, distributor conflict, platform ban rules, rebate flippers, blocked clip sharing, and **portfolio hypocrisy**—matched to your real test clock (48h digital · pre-MOQ retail · 30/90d B2B/regulated · stage-gate bets).
 4. **Honest & light enough to use every week.** Missing data stays **`MISSING`**. AI takes stay **`Simulated`**. Ends every run with a **`Next-Campaign Hook`**—at **~1.4K input tokens** in `quick` mode.
 
 ---
@@ -41,19 +41,19 @@
 
 ---
 
-## Real-World Backtest Scorecard (7 Brands)
+## Built for Everyday Businesses — Not Just Big-Budget Brands
 
-Full notes & verified published sources → **[docs/real-world-backtest.md](./docs/real-world-backtest.md)**
+Instead of cherry-picking famous case studies that look nothing like your business, `marketing-prism` adapts the **veto check** and **test clock** to *your* reality:
 
-| Brand Case | Real Outcome (`Verified`) | What `marketing-prism` v3.0 Catches / Preserves |
+| Your Business | Common Mistake It Catches First | Right Test Clock |
 | :--- | :--- | :--- |
-| **Liquid Death** | \$333M rev (2024) · \$1.4B val | **`PASS (Edge)`** on parody & skull tallboy · catches MOQ/freight/security veto |
-| **Red Bull Stratos** | 8M+ concurrent YouTube · 52M+ views | **`PASS (Edge)`** on 39 km jump · demands 60s delay + safety veto + stage-gate |
-| **Quibi** *(flop)* | \$1.75B raised → shut down in 6 mo | **Double `KILL`** (`G1` free rivals + `G2` blocked sharing & no TV) |
-| **Patagonia** *(2011→2026)* | Myth busted (`+30%` unproved) · 2016 = \$10M/day · Worn Wear ~\$13M FY26 | **`G3` Causality Check** + hypocrisy mutation (words → receipts) |
-| **Spotify Wrapped** | 200M users & 500M+ shares (2025) → 635M (2026) | **Compounding mutation loop** (`G1` playlist → `G2` in-app → `G4` *Party*) |
-| **Dove Real Beauty** | ~\$2.5B → >\$4B (decade 1) · *Sketches* 114M+ views <1 mo | **Portfolio-Hypocrisy Check** (`G2`) + era-by-era mutation |
-| **Duolingo** | TikTok ~35K → 16M–18.7M · May 2025 AI backlash | Separates meme flywheel from real trust breaches |
+| **SaaS & Apps** | Fake urgency timers, unpaid feature bloat, competing with free workarounds | 48h digital smoke test |
+| **Agencies & Consultants** | Generic "10 tips" offers, weak proof, unredacted client-data friction | 48h outreach / volunteer teardown |
+| **E-Commerce & Retail** | Signing MOQs early, freight/voucher margin bleed, gift-buyer vs. user mismatch | Pre-MOQ waitlist / small batch |
+| **Local Services & Clinics** | Jargon-heavy pages, missing trust receipts, spammy promo blasts | Local trial batch / booking check |
+| **Enterprise B2B** | Cold-spam tone, missing champion internal memo, InfoSec & partner conflicts | 30 / 90-day committee gate |
+| **Regulated Finance & Health** | Unapproved claims, legal review lag, bonus flippers & zero-LTV churn | Legal pre-clear + hold cohort |
+| **Creators & Courses** | Paywalling before trust, sounding like every other AI thread, blocked sharing | Un-gated sample + reply signal |
 
 ---
 
@@ -129,5 +129,5 @@ python3 scripts/validate_skill.py                    # Run full repo CI check lo
 ```
 
 ## Contributing & License
-Want to add a vertical gate, regional pack, or real-world backtest? See [CONTRIBUTING.md](./CONTRIBUTING.md).
+Want to add a vertical gate, regional pack, or industry stress-test example? See [CONTRIBUTING.md](./CONTRIBUTING.md).
 Licensed under [MIT](./LICENSE) © 2027 ringofai.
