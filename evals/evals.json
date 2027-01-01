@@ -1,6 +1,6 @@
 {
   "skill": "marketing-prism",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "cases": [
     {
       "id": "state-machine-weak-idea-mutates-or-aborts",
@@ -60,6 +60,17 @@
         "Selects Hybrid track",
         "Loads vertical-gates.md and apac-and-global-context.md",
         "Catches rebate flippers and legal review lag (no 48h SaaS test)"
+      ]
+    },
+    {
+      "id": "nightshift-100-checks-silent-scan",
+      "mode": "nightshift",
+      "prompt": "Nightshift check everything before we print 5,000 promo boxes and run a 20% cashback campaign across marketplace & retail.",
+      "assertions": [
+        "Loads references/100-checks-bank.md",
+        "Does NOT dump all 100 bullets into the response",
+        "Surfaces ONLY top 3-5 lethal risks citing #ID (e.g., #27, #32, #34, #35)",
+        "Follows 5-part output flow with clear What to Ask Next"
       ]
     }
   ]

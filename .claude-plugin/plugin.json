@@ -1,7 +1,7 @@
 {
   "name": "marketing-prism",
-  "version": "3.0.0",
-  "description": "Stop polishing dead marketing ideas. Hard-gated state machine (Switching Force -> Chain Veto -> Believability -> Beige & Edge) with 2-bounce mutations, Regression Lock, ABORT rule & ~1.4K token quick mode.",
+  "version": "3.1.0",
+  "description": "Most AI cheers on bad ideas. Ours kills them first. 4 hard gates on the surface, 100 sleepless-night checks underneath (lazy-loaded)—2-bounce rebuilds, ABORT rule & ~1.4K tok quick mode.",
   "author": {
     "name": "ringofai",
     "url": "https://github.com/ringofai"

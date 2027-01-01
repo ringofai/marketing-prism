@@ -15,6 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 BUDGETS: dict[str, int] = {
     "SKILL.md": 1450,
     "references/functional-seats.md": 800,
+    "references/100-checks-bank.md": 2600,
     "references/vertical-gates.md": 650,
     "references/outside-lenses.md": 600,
     "references/serendipity-playbook.md": 500,
@@ -43,9 +44,14 @@ MODES: dict[str, list[str]] = {
         "references/vertical-gates.md",
         "references/apac-and-global-context.md",
     ],
-    "deep (all refs)": [
+    "nightshift (100q)": [
+        "SKILL.md",
+        "references/100-checks-bank.md",
+    ],
+    "deep / forge": [
         "SKILL.md",
         "references/functional-seats.md",
+        "references/100-checks-bank.md",
         "references/vertical-gates.md",
         "references/outside-lenses.md",
         "references/serendipity-playbook.md",

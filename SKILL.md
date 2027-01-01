@@ -7,7 +7,7 @@ description: >-
   the #1 reason strangers ignore, distrust, or veto your idea before you spend—
   without turning bold ideas beige. Not for writing final ad copy.
 metadata:
-  version: 3.0.0
+  version: 3.1.0
   license: MIT
 ---
 
@@ -19,7 +19,7 @@ Find the **#1 reason strangers do nothing**, mutate weak ideas into stronger one
 
 ## Voice & Clarity Rules
 - **To the user:** Blunt, logical, zero fluff. Name what kills results first—no warm-up, no textbook prose.
-- **No cryptic labels without plain meaning:** Whenever using `G1–G4`, `PASS (Edge)`, `MISSING`, or `Track`, write 1 short plain phrase so a first-time user reads it effortlessly.
+- **No cryptic labels without plain meaning:** Briefly explain `G1–G4`, `PASS (Edge)`, `MISSING`, or `Track` in plain words.
 - **Customer-facing rewrites:** Match buyer trust context (sharp/witty for consumer/social; calm, licensed, forwardable for finance/B2B).
 - **Beige Check:** If a rival could slap their logo on your rewrite and nothing breaks, **throw it away**.
 
@@ -39,9 +39,10 @@ Load **only** the refs for the mode. Single-context compact output by default (s
 | **`audit`** | Draft post, page, screenshot | `apac-and-global-context.md` *(if APAC/non-EN)* | Table + rewrites |
 | **`explore`** | Stuck, anomalies, fresh angles | `outside-lenses.md` + `serendipity-playbook.md` | 2–3 plays + seed |
 | **`full`** *(default)* | Real launch, pricing, campaign | `functional-seats.md` *(+ `vertical-gates.md` if reg/retail/B2B; + `apac` if APAC/ZH/JP/KR)* | ≤ 550w *(2 bounces)* |
-| **`deep` / `forge`** | One-way door | Above + `outside-lenses.md` + `considerate-guardrail.md` + optional subagents | Full trace |
+| **`nightshift`** | "Check everything", sleepless-night scan | `100-checks-bank.md` *(scan silently, top 3–5 `#ID` kills only!)* | Top kills |
+| **`deep` / `forge`** | One-way door | All refs *(+ `100-checks-bank.md`, optional subagents)* | Full trace |
 
-Refs: `./references/functional-seats.md`, `./references/vertical-gates.md`, `./references/outside-lenses.md`, `./references/serendipity-playbook.md`, `./references/apac-and-global-context.md`, `./references/considerate-guardrail.md`.
+Refs: `./references/functional-seats.md`, `./references/100-checks-bank.md`, `./references/vertical-gates.md`, `./references/outside-lenses.md`, `./references/serendipity-playbook.md`, `./references/apac-and-global-context.md`, `./references/considerate-guardrail.md`.
 
 ## Step 2 — State Machine (`G1 → G2 → G3 → G4`)
 Run **in exact order**. Spend 1 line on `PASS`; spend 80% of space on **`KILL` → `MUTATE` → `REGRESSION LOCK`**.

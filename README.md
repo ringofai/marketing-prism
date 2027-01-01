@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml"><img src="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg" alt="Validate Skill"></a>
-  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.0.0-11110F" alt="Version 3.0.0"></a>
+  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.1.0-11110F" alt="Version 3.1.0"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F6B43" alt="MIT License"></a>
   <a href="#token-efficiency-built-for-weekly-use"><img src="https://img.shields.io/badge/quick_mode-~1.4K_input_tokens-C9301A" alt="Token Budget"></a>
 </p>
 
 <p align="center">
   <strong>Most AI cheers on bad ideas. Ours kills them first.</strong><br>
-  Stress-test any launch, price, or pitch before you spend a dollar. <strong>Keep the bold edge.</strong> Fix what's broken. Walk away from what's dead — in <strong>~1.4K input tokens</strong>.
+  <strong>4 hard gates on the surface. 100 sleepless-night checks underneath.</strong> Keep the bold edge. Fix what's broken. Walk away from what's dead — in <strong>~1.4K input tokens</strong>.
 </p>
 
 ---
@@ -26,7 +26,7 @@
 
 1. **Rebuilds or kills — never just comments.** If an idea fails a question, softer wording is **banned**. It forces a real rebuild (*Flip it · Cut the friction · Steal outside marketing*), re-checks earlier steps, or tells you to **walk away (`ABORT`)** after two strikes.
 2. **Keeps bold edge while killing expensive waste.** Separates *harmless humor & standout voice* (**`PASS (Edge)`**) from *real risk* (fake scarcity, blocked sharing, unvalidated spend, portfolio hypocrisy).
-3. **Catches invisible vetoes *before* you write copy.** Legal, margin, IT/InfoSec, distributor conflict, platform ban rules, rebate flippers, blocked clip sharing, and **portfolio hypocrisy**—matched to your real test clock (48h digital · pre-MOQ retail · 30/90d B2B/regulated · stage-gate bets).
+3. **4 simple gates — 100 real-world checks underneath.** Run **`nightshift`** mode when you can't sleep: AI silently scans [references/100-checks-bank.md](./references/100-checks-bank.md) (margin, vouchers, MOQs, legal lag, InfoSec, bans, flippers, causality, jargon, creative edge…) and wakes you up with **only the top 3–5 lethal risks**.
 4. **Honest & light enough to use every week.** Missing data stays **`MISSING`**. AI takes stay **`Simulated`**. Ends every run with a **`Next-Campaign Hook`**—at **~1.4K input tokens** in `quick` mode.
 
 ---
@@ -37,7 +37,7 @@
   <img src="./assets/how-it-works.png" alt="Four hard questions. Two chances to rebuild. Ship it or walk away." width="100%">
 </p>
 
-*(Sharp internal critic & rebuild prompts live inside `references/functional-seats.md` so they power every run without cluttering your context window.)*
+*(Simple 4-gate view up front. Full 100-check bank & critic prompts stay lazy-loaded inside `references/` so daily runs stay fast and cheap.)*
 
 ---
 
@@ -78,15 +78,15 @@ Also compatible with **OpenClaw**, **GitHub Copilot**, **Windsurf**, and **OpenC
 ```
 
 ### 3. Download ZIP (Claude Web / Desktop — No Terminal Needed)
-Download **[marketing-prism-v3.0.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v3.0.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)).
+Download **[marketing-prism-v3.1.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v3.1.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)).
 
 ### 4. Zero-Install Copy-Paste Prompt (ChatGPT / Claude / Gemini Web)
 
 <details>
-<summary><b>Click to expand the 10-second v3.0 State Machine prompt</b></summary>
+<summary><b>Click to expand the 10-second v3.1 State Machine prompt</b></summary>
 
 ```text
-Act as Marketing Prism v3.0 (≤280w). Be blunt—name what kills results first.
+Act as Marketing Prism v3.1 (≤280w). Be blunt—name what kills results first.
 No textbook prose. Label AI takes [Simulated] and missing data [MISSING].
 
 Idea / launch: [...]
@@ -117,8 +117,9 @@ Next-Campaign Hook · Stop/Skip (2) · Cycle-Matched Test + Kill Signal.
 | **`audit`** *(localized)* | Regional / non-English check | `SKILL.md` + 1 ref | **~2.1K** | Table + rewrites |
 | **`explore`** | Stuck, anomalies, fresh angles | `SKILL.md` + 2 refs | **~2.3K** | 2–3 plays + seed |
 | **`full`** *(default)* | Real launch, pricing, campaign | `SKILL.md` + 1 ref | **~2.0K** | ≤ 550w (2 bounces) |
-| **`full`** *(+vertical)* | Regulated / Retail / B2B | `SKILL.md` + 2 refs | **~2.6K** | ≤ 550w (2 bounces) |
-| **`deep` / `forge`** | One-way door (+ optional subagents) | All refs | **~4.6K+** | Full trace |
+| **`full`** *(+vertical)* | Regulated / Retail / B2B | `SKILL.md` + 2 refs | **~2.7K** | ≤ 550w (2 bounces) |
+| **`nightshift`** | Scan all **100 checks** silently | `SKILL.md` + `100-checks-bank.md` | **~3.3K** | Top 3–5 `#ID` kills |
+| **`deep` / `forge`** | One-way door (+ optional subagents) | All refs | **~6.5K+** | Full trace |
 
 ## Zero-Token Local Helpers (`scripts/`)
 ```bash
