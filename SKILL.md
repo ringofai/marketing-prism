@@ -7,7 +7,7 @@ description: >-
   serendipity seeds before spending budget. Global + APAC/Chinese-language aware.
   Not for final copy, ads, or analytics.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   license: MIT
 ---
 
