@@ -17,30 +17,15 @@
 
 ---
 
-## Try It Right Now
+## Get Started (Install the Skill)
 
 <p align="center">
-  <img src="./assets/try-it-now.png" alt="Paste once. Get the blunt truth. 3 simple steps inside ChatGPT, Claude, or Gemini." width="100%">
+  <img src="./assets/try-it-now.png" alt="Install once. Run before every launch. Real agent skill, not a copy-paste prompt." width="100%">
 </p>
 
-<details>
-<summary><b>Click to copy the plain-English prompt (no terminal, no GitHub needed)</b></summary>
-
-```text
-Be brutally honest before I spend money or send this. Don't cheerlead, don't soften weak ideas, and never invent stats (label missing numbers [MISSING] and AI reactions [Simulated]).
-
-Check in order:
-1. Demand: Why would strangers drop today's free habit/workaround right now?
-2. Blockers & Math: Who kills this behind the scenes (margin/discount stacking, MOQ, Legal/InfoSec/AI-data, ad/WhatsApp/payment bans, CFO approval)? Keep real legal/InfoSec checks [GATED] — a draft 1-pager never clears them.
-3. Proof: Remove every adjective—what fact remains? Does the ad noun match checkout?
-4. Edge: Delete my logo—could 5 rivals post this? Keep obvious parody bold; give 1 concrete mobile visual hook.
-
-Reply in plain executive English, 5 short parts (<=280 words):
-Bottom Line (SHIP / MUTATED / GATED / ABORT) · 4 Checks · What Changed (max 2 rebuilds) · Action Plan (copy + visual hook + Stop/Skip 2 + Test & Kill Signal) · What to Ask Next.
-
-My idea: [paste your launch, pricing, or draft here]
-```
-</details>
+<p align="center">
+  <code>npx skills add ringofai/marketing-prism</code> &nbsp;·&nbsp; <a href="#install-any-major-agent">All install options (Cursor · Gemini CLI · Antigravity · Codex · ZIP)</a>
+</p>
 
 ---
 

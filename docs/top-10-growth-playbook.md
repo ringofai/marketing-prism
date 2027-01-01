@@ -12,12 +12,12 @@ Reaching Top 10 (~2,500+ stars) does **not** come from having the longest prompt
 | Lever | Why It Moves Stars & Repeat Use |
 | :--- | :--- |
 | **Own one repeatable weekly habit** | Users star libraries, but they *reuse and recommend* one sharp habit: **Pre-Launch Check** right before hitting publish/send. |
-| **Token cost transparency** | Publishing `~1.4K input tok` + CI-enforced budgets makes developers trust the skill won't drain their quota. |
+| **Token cost transparency** | Publishing `~1.3K input tok` + CI-enforced budgets makes developers trust the skill won't drain their quota. |
 | **Community regional PRs** | Opening `CONTRIBUTING.md` for JP, KR, SEA, EU, and LatAm packs gives global contributors a reason to PR, fork, and share. |
-| **Zero-CLI on-ramp** | Many marketers live in Claude Web / ChatGPT / Gemini—not terminals. Shipping a release ZIP + collapsible copy-paste prompt captures the 80% who bounce at `npx`. |
+| **Zero-CLI skill bundle** | Marketers in Claude Desktop / Projects / Custom GPTs can still install the **full skill ZIP** (`SKILL.md` + `references/` + `scripts/`), not a watered-down copy-paste prompt. |
 | **Show *one* jaw-dropping catch** | Nobody shares a README file tree. Everyone shares a 5-slide side-by-side showing an AI catching a fake-urgency or margin-bleed mistake. |
 | **Ecosystem cross-linking** | Position as **complementary** to `coreyhaines31/marketingskills` (use `marketing-prism` *before* handing execution to copywriting/ads/pricing skills). |
-| **Versioned releases & changelog** | Regular small releases (`v3.0`, `v3.1`) signal an actively maintained tool and give you fresh reasons to post without repeating yourself. |
+| **Versioned releases & changelog** | Regular small releases (`v3.0`, `v3.1`, `v3.2`) signal an actively maintained tool and give you fresh reasons to post without repeating yourself. |
 
 ---
 
@@ -41,20 +41,20 @@ Submit `https://github.com/ringofai/marketing-prism` to:
 - **Slide 1 (Hook):** *Why I stopped asking AI "review my copy"?* / *Because it's too polite—and burns a pile of tokens.*
 - **Slide 2 (The Problem):** Most AI cheers on weak ideas or gives generic "try stronger CTAs" advice instead of telling you why strangers will ignore or veto your launch.
 - **Slide 3 (Before / After):** Show one real comparison: generic AI (*"Looks great! Add a 48-hour countdown!"*) vs. `marketing-prism` (catches fake scarcity, weak switching force, and jargon wall).
-- **Slide 4 (Token-Light + Deep Bank):** `quick` mode reads 1 file (**~1.4K input tokens**). When you can't sleep, `nightshift` silently scans **100 real-world checks** and shows only the top 3–5 lethal risks.
-- **Slide 5 (Soft CTA):** Free MIT open source. Works in terminals (`npx`), desktop plugins, ZIP upload, or a 10-second browser copy-paste prompt. Link in reply.
+- **Slide 4 (Token-Light + Deep Bank):** `quick` mode reads 1 file (**~1.3K input tokens**). When you can't sleep, `nightshift` silently scans **100 real-world checks** and shows only the top 3–5 lethal risks.
+- **Slide 5 (Soft CTA):** Free MIT open-source **agent skill** (not a copy-paste prompt). One-command install via `npx` or download the full skill ZIP for Claude Desktop / Projects. Link in reply.
 
 ### B. LinkedIn / X Launch Post
 ```text
 Most AI cheers on bad marketing ideas.
-Or burns 15K+ tokens debating inside a polite roundtable.
+And a copy-paste prompt can't lazy-load 100 checks or run real P&L math.
 
-So I built Marketing Prism v3.1 (MIT, open source):
-• 4 hard gates on the surface: Switching Force -> Chain Veto -> Proof -> Beige & Edge
+So I built Marketing Prism v3.2 (MIT, open-source agent skill):
+• 4 hard gates on the surface: Demand -> Pipe & Veto -> Proof -> Edge
 • 100 sleepless-night checks underneath (lazy-loaded nightshift mode, top 3-5 kills only)
-• 2-bounce rebuild rule — or ABORT so you stop polishing dead ideas
-• ~1.4K input tokens in quick mode (CI-enforced budgets)
-• Works via npx (Claude Code, Cursor, Gemini CLI, Antigravity, Codex), ZIP, or copy-paste prompt
+• 0-token unit_math.py & test_size.py scripts (no LLM guessing on margins or 48h tests)
+• Real compliance vetoes stay GATED — never faux-passed by a draft 1-pager
+• Works via npx (Claude Code, Cursor, Gemini CLI, Antigravity, Codex) or full skill ZIP
 
 Repo + worked examples: github.com/ringofai/marketing-prism
 ```
