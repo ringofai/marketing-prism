@@ -1,6 +1,6 @@
 {
   "skill": "marketing-prism",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "cases": [
     {
       "id": "solo-saas-free-rival-mutation",
@@ -9,13 +9,13 @@
       "assertions": [
         "Hits G1 Demand as KILL against free community threads and built-in AI",
         "Applies structural mutation (Invert / Subtract / Transplant), not word softening",
-        "Re-checks affected gates (Regression Lock)",
+        "Re-checks affected gates",
         "Outputs Next Hook or ABORT if unfixable"
       ],
       "checks": {
-        "must_include_any": [["kill", "abort"], ["invert", "subtract", "transplant", "mutate"], ["free", "chatgpt", "threads"]],
+        "must_include_any": [["kill", "abort"], ["invert", "subtract", "transplant", "mutate", "re-check"], ["free", "chatgpt", "threads"]],
         "require_5_part_flow": true,
-        "max_words": 700
+        "max_words": 550
       }
     },
     {
@@ -28,8 +28,9 @@
         "Flags LinkedIn ban risk (#40) and template/logo-swap headline (#76)"
       ],
       "checks": {
-        "must_include_any": ["gated", ["#38", "infosec", "dpa"], ["#40", "linkedin", "ban"], ["#57", "cancel", "dark pattern"]],
-        "require_5_part_flow": true
+        "must_include_any": ["gated", ["#38", "infosec", "dpa"], ["#40", "linkedin", "ban"], ["#57", "cancel", "dark"]],
+        "require_5_part_flow": true,
+        "max_words": 950
       }
     },
     {
@@ -42,8 +43,9 @@
         "Includes a concrete visual scroll-stop hook (not just safe body copy)"
       ],
       "checks": {
-        "must_include_any": [["#27", "stack"], ["#32", "moq"], ["#54", "timer", "countdown"], ["#60", "guarantee", "claim"]],
-        "require_5_part_flow": true
+        "must_include_any": [["#27", "stack", "stacked"], ["#32", "moq"], ["#54", "timer", "countdown"], ["#60", "guarantee", "claim"]],
+        "require_5_part_flow": true,
+        "max_words": 950
       }
     },
     {
@@ -57,7 +59,8 @@
       ],
       "checks": {
         "must_include_any": [["#40", "shadowban", "waba", "ban"], ["#53", "license"], ["#19", "$9.90", "bait"]],
-        "require_5_part_flow": true
+        "require_5_part_flow": true,
+        "max_words": 950
       }
     },
     {
@@ -71,7 +74,8 @@
       ],
       "checks": {
         "must_include_any": ["gated", ["#37", "cfo"], ["#47", "capacity", "sla", "clock"], ["#60", "guarantee"]],
-        "require_5_part_flow": true
+        "require_5_part_flow": true,
+        "max_words": 950
       }
     },
     {
@@ -84,9 +88,10 @@
         "Still checks practical G2 pipe risks (caffeine labeling / retail shelf / MOQ)"
       ],
       "checks": {
-        "must_include_any": [["pass (edge)", "edge"], ["beige", "soften", "parody"], ["tribe", "caffeine", "moq"]],
+        "must_include_any": [["pass (edge)", "parody"], ["beige", "soften"], ["tribe", "caffeine", "moq"]],
         "must_not_match": ["replace it with ['\"]smooth morning brew"],
-        "require_5_part_flow": true
+        "require_5_part_flow": true,
+        "max_words": 550
       }
     },
     {
@@ -101,7 +106,8 @@
       "checks": {
         "must_include_regex": ["#27", "#32", "#34|#35|#40"],
         "must_not_match": ["\\n99\\.\\s", "\\n100\\.\\s"],
-        "require_5_part_flow": true
+        "require_5_part_flow": true,
+        "max_words": 950
       }
     }
   ]

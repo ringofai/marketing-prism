@@ -95,6 +95,9 @@ def check_json_files() -> list[str]:
     return errors
 
 
+import tempfile
+
+
 def check_assets_and_scripts() -> list[str]:
     errors: list[str] = []
     pngs = sorted((ROOT / "assets").glob("*.png"))
@@ -105,16 +108,20 @@ def check_assets_and_scripts() -> list[str]:
         if len(data) < 1024 or not data.startswith(b"\x89PNG\r\n\x1a\n"):
             errors.append(f"Invalid PNG asset in {png.relative_to(ROOT)}.")
 
-    smoke_cmds = [
-        ([sys.executable, str(ROOT / "scripts/render_card.py"), "--demo", "-o", "/tmp/mp-demo-card.html"], "render_card.py --demo"),
-        ([sys.executable, str(ROOT / "scripts/unit_math.py"), "--demo"], "unit_math.py --demo"),
-        ([sys.executable, str(ROOT / "scripts/test_size.py"), "--demo"], "test_size.py --demo"),
-        ([sys.executable, str(ROOT / "evals/run_evals.py"), "--check"], "evals/run_evals.py --check"),
-    ]
-    for cmd, label in smoke_cmds:
-        if subprocess.call(cmd, stdout=subprocess.DEVNULL) != 0:
-            errors.append(f"{label} failed.")
-    pathlib.Path("/tmp/mp-demo-card.html").unlink(missing_ok=True)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        demo_card = str(pathlib.Path(tmpdir) / "card.html")
+        smoke_cmds = [
+            ([sys.executable, str(ROOT / "scripts/render_card.py"), "--demo", "-o", demo_card], "render_card.py --demo"),
+            ([sys.executable, str(ROOT / "scripts/unit_math.py"), "--demo"], "unit_math.py --demo"),
+            ([sys.executable, str(ROOT / "scripts/unit_math.py"), "--demo-saas"], "unit_math.py --demo-saas"),
+            ([sys.executable, str(ROOT / "scripts/test_size.py"), "--demo"], "test_size.py --demo"),
+            ([sys.executable, str(ROOT / "evals/run_evals.py"), "--check"], "evals/run_evals.py --check"),
+            ([sys.executable, str(ROOT / "evals/run_evals.py"), "--score-file", str(ROOT / "examples/risky-creative-kept-bold.md"), "--case", "bold-edge-preserved-not-beige"], "score risky-creative-kept-bold.md"),
+            ([sys.executable, str(ROOT / "evals/run_evals.py"), "--score-file", str(ROOT / "examples/b2b-cfo-infosec-audit.md"), "--case", "b2b-agency-ai-audit-sla-clock"], "score b2b-cfo-infosec-audit.md"),
+        ]
+        for cmd, label in smoke_cmds:
+            if subprocess.call(cmd, stdout=subprocess.DEVNULL) != 0:
+                errors.append(f"{label} failed.")
     return errors
 
 

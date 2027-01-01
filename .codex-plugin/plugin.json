@@ -1,6 +1,6 @@
 {
   "name": "marketing-prism",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "description": "Most AI cheers on bad ideas. Ours kills them first. 4 hard gates up front, 100 lazy-loaded checks underneath, GATED compliance rule, 0-token unit-math & sample-size scripts, runnable evals—~1.2K input tokens in quick mode.",
   "author": "ringofai",
   "repository": "https://github.com/ringofai/marketing-prism",

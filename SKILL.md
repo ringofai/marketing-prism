@@ -7,7 +7,7 @@ description: >-
   and an ABORT rule. Finds the #1 reason strangers ignore, distrust, or veto
   your idea before you spend—without turning bold ideas beige.
 metadata:
-  version: 3.2.0
+  version: 3.2.1
   license: MIT
 ---
 
@@ -16,7 +16,7 @@ metadata:
 Find the **#1 reason strangers do nothing**, rebuild weak ideas, mark real blockers **`GATED`**, or **`ABORT`** before burning cash.
 
 ## Rules (Blunt, Clean, Honest)
-- **Lead with the kill:** Zero warm-up, zero textbook prose. Plain words—put the label legend once at the bottom, never stacked inline.
+- **Lead with the kill:** Zero warm-up, zero textbook prose. **Write outputs in plain executive English**—never leak internal terms (`Regression Lock`, `Transplant`, `WTP`, `Luck Seed`) directly; say *Re-check*, *Borrow*, *willingness to pay*, *Small test bet*. Put the 1-line legend once at the bottom.
 - **No faux-passing compliance:** Legal, InfoSec, DPA/AI-data, and ad-law vetoes **cannot** be `PASS`ed by a draft 1-pager. Keep them **`GATED`** until a real artifact exists.
 - **Do the math first:** When numbers exist, run `unit_math.py` / `test_size.py` (0 tokens) before printing any CPA or 48h test line. Absent numbers stay **`MISSING`**.
 - **Protect bold edge:** Match buyer trust context; if 5 rivals could slap their logo on your rewrite, throw it away.

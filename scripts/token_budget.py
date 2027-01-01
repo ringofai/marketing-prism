@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Measure approximate token footprint and mode-by-mode input budgets for marketing-prism.
 
-Zero external dependencies. Uses a conservative heuristic (~3.8 chars/token for mixed EN/ZH).
+Zero external dependencies. Uses a conservative heuristic (~3.8 chars/token for English Markdown).
 Exit code 1 if any file exceeds its token ceiling.
 """
 
