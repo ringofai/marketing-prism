@@ -37,7 +37,11 @@
   <img src="./assets/how-it-works.png" alt="Four hard questions. Two chances to rebuild. Ship it or walk away." width="100%">
 </p>
 
-*(Simple 4-gate view up front. Full 100-check bank & critic prompts stay lazy-loaded inside `references/` so daily runs stay fast and cheap.)*
+<p align="center">
+  <img src="./assets/workflow-architecture.png" alt="Not a checklist. A thinking loop — non-linear decision flow, 100-check bank, and token-power curve." width="100%">
+</p>
+
+*(Fast & cheap on clean ideas — zero extra hurdles at ~1.4K tokens. Deep thinking, the 100-check bank & critic prompts stay lazy-loaded inside `references/` until something breaks.)*
 
 ---
 
