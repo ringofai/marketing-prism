@@ -59,7 +59,7 @@ npx skills add ringofai/marketing-prism
 ```
 
 ### 3. Download ZIP (Claude Web / Desktop — No Terminal Needed)
-Download the latest **`marketing-prism-v1.1.0.zip`** from [GitHub Releases](https://github.com/ringofai/marketing-prism/releases) and upload under **Customize → Skills / Plugins**.
+Download **[marketing-prism-v1.1.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v1.1.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
 
 ### 4. Zero-Install Copy-Paste Prompt (ChatGPT / Claude / Gemini Web)
 
