@@ -12,12 +12,12 @@ Reaching Top 10 (~2,500+ stars) does **not** come from having the longest prompt
 | Lever | Why It Moves Stars & Repeat Use |
 | :--- | :--- |
 | **Own one repeatable weekly habit** | Users star libraries, but they *reuse and recommend* one sharp habit: **Pre-Launch Check** right before hitting publish/send. |
-| **Token cost transparency** | Publishing `~1.0K input tok` + CI-enforced budgets makes developers trust the skill won't drain their quota. |
+| **Token cost transparency** | Publishing `~1.4K input tok` + CI-enforced budgets makes developers trust the skill won't drain their quota. |
 | **Community regional PRs** | Opening `CONTRIBUTING.md` for JP, KR, SEA, EU, and LatAm packs gives global contributors a reason to PR, fork, and share. |
 | **Zero-CLI on-ramp** | Many marketers live in Claude Web / ChatGPT / Gemini—not terminals. Shipping a release ZIP + collapsible copy-paste prompt captures the 80% who bounce at `npx`. |
-| **Show *one* jaw-dropping catch** | Nobody shares a README file tree. Everyone shares a 5-slide side-by-side showing an AI catching a fake-urgency or translated-tone mistake. |
+| **Show *one* jaw-dropping catch** | Nobody shares a README file tree. Everyone shares a 5-slide side-by-side showing an AI catching a fake-urgency or margin-bleed mistake. |
 | **Ecosystem cross-linking** | Position as **complementary** to `coreyhaines31/marketingskills` (use `marketing-prism` *before* handing execution to copywriting/ads/pricing skills). |
-| **Versioned releases & changelog** | Regular small releases (`v1.1`, `v1.2`) signal an actively maintained tool and give you fresh reasons to post without repeating yourself. |
+| **Versioned releases & changelog** | Regular small releases (`v3.0`, `v3.1`) signal an actively maintained tool and give you fresh reasons to post without repeating yourself. |
 
 ---
 
@@ -33,35 +33,36 @@ Submit `https://github.com/ringofai/marketing-prism` to:
 
 ---
 
-## 3. Ready-to-Post Launch Assets
+## 3. Ready-to-Post Launch Assets (English Templates)
 
-### A. Traditional Chinese Threads Carousel (HK / TW — 5 Slides)
-- **Slide 1 (Hook):** `為什麼我不再只叫 AI「幫我看文案」？` / `因為它太客氣，而且一次燒掉一堆 token。`
-- **Slide 2 (The Gap):** 致敬 `marketing-council` 討論串裡大家點出的 3 個盲點：缺「沒買單的 13 號客人」、缺「最沒把握的假設」、缺「繁中/本地語境檢查」。
-- **Slide 3 (Before/After):** 放一張對比：一般 AI（喊「限時 48 小時可升 20-30%！」）vs. `marketing-prism`（直接抓出假倒數 + 混合口語 + 硬體詞彙門檻）。
-- **Slide 4 (Token-Light):** `quick` 模式只讀 1 個檔（**~1.0K input tokens**），不亂開一堆 subagent，每週真的用得下去。
-- **Slide 5 (Soft CTA):** 免費 MIT 開源，**不懂 GitHub 也有瀏覽器複製貼上版 & ZIP**。留言或自介自取。
+*(Adapt these into your local language when posting on regional accounts.)*
 
-### B. English LinkedIn / X Launch Post
+### A. 5-Slide Social Carousel (Threads / Instagram / LinkedIn)
+- **Slide 1 (Hook):** *Why I stopped asking AI "review my copy"?* / *Because it's too polite—and burns a pile of tokens.*
+- **Slide 2 (The Problem):** Most AI cheers on weak ideas or gives generic "try stronger CTAs" advice instead of telling you why strangers will ignore or veto your launch.
+- **Slide 3 (Before / After):** Show one real comparison: generic AI (*"Looks great! Add a 48-hour countdown!"*) vs. `marketing-prism` (catches fake scarcity, weak switching force, and jargon wall).
+- **Slide 4 (Token-Light + Deep Bank):** `quick` mode reads 1 file (**~1.4K input tokens**). When you can't sleep, `nightshift` silently scans **100 real-world checks** and shows only the top 3–5 lethal risks.
+- **Slide 5 (Soft CTA):** Free MIT open source. Works in terminals (`npx`), desktop plugins, ZIP upload, or a 10-second browser copy-paste prompt. Link in reply.
+
+### B. LinkedIn / X Launch Post
 ```text
-Most AI "marketing council" skills have two quiet problems:
-1. They burn 15K–30K tokens debating inside Western funnel hype.
-2. Nobody sits in the chair of the buyer who checked your price and closed the tab.
+Most AI cheers on bad marketing ideas.
+Or burns 15K+ tokens debating inside a polite roundtable.
 
-So I built Marketing Prism (MIT, open source):
-• ~1.0K input tokens in Quick mode (CI-enforced budgets)
-• Always seats the Reluctant Non-Buyer ("13th Chair")
-• Global + APAC / Chinese-language nuance (Threads, Xiaohongshu, LINE, WhatsApp)
-• Outside-discipline structural transfer + bounded 5% Serendipity Seeds
-• Works via npx, Claude plugin, ZIP upload, or copy-paste web prompt
+So I built Marketing Prism v3.1 (MIT, open source):
+• 4 hard gates on the surface: Switching Force -> Chain Veto -> Proof -> Beige & Edge
+• 100 sleepless-night checks underneath (lazy-loaded nightshift mode, top 3-5 kills only)
+• 2-bounce rebuild rule — or ABORT so you stop polishing dead ideas
+• ~1.4K input tokens in quick mode (CI-enforced budgets)
+• Works via npx (Claude Code, Cursor, Gemini CLI, Antigravity, Codex), ZIP, or copy-paste prompt
 
-Repo + worked before/after examples: github.com/ringofai/marketing-prism
+Repo + worked examples: github.com/ringofai/marketing-prism
 ```
 
-### C. Xiaohongshu (小紅書) Note Outline
-- **Title:** `別讓AI順著你誇！這個省Token的行銷避坑檢查法`
-- **Visuals:** 4–5 clean cards comparing "普通提問" vs. "棱鏡檢查（未買單客人 + 本土語境 + 誠實護欄）".
-- **Body:** Share 1 real draft teardown directly in the post (saveable standalone value; no aggressive external-link funneling).
+### C. Short-Form Saveable Note Outline
+- **Title:** *Stop letting AI agree with your weak launch draft (low-token pre-launch check)*
+- **Visuals:** 4–5 clean cards comparing "Generic AI prompt" vs. "Prism check (Switching Force + Veto + Proof + Edge)".
+- **Body:** Share 1 real draft teardown directly inside the post (standalone saveable value; no aggressive external-link funneling).
 
 ---
 
