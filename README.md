@@ -1,55 +1,55 @@
 # Marketing Prism
 
 [![Validate Skill](https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg)](https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml)
-[![Version](https://img.shields.io/badge/version-1.3.0-blue)](https://github.com/ringofai/marketing-prism/releases)
+[![Version](https://img.shields.io/badge/version-2.0.0-blue)](https://github.com/ringofai/marketing-prism/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
-[![Token Budget](https://img.shields.io/badge/quick_mode-~1.3K_input_tokens-brightgreen)](#token-efficiency-built-for-repeat-use)
+[![Token Budget](https://img.shields.io/badge/quick_mode-~1.4K_input_tokens-brightgreen)](#token-efficiency-built-for-repeat-use)
 
-**Stop letting AI tell you a weak marketing idea is "great"—or turn a bold one beige.**
+**Find the #1 reason strangers will ignore, distrust, or veto your marketing idea—*before* you build, write, or spend.**
 
-Run your launch, pricing, positioning, or draft past a **reluctant non-buyer ("13th Chair")**, blunt critique, ethics check, and outside-industry angle *before* you spend money. **Dual-Track** (`Conversion` vs. `Brand/Asymmetric`) so it kills Quibi-style waste without ruining Liquid Death-style edge.
+AI made generating copy and ads almost free. That made **killing weak ideas early** the most valuable marketing skill left. `marketing-prism` v2.0 runs a blunt, first-principles stress test across **4 Kill-Shot Gates** without sanding off bold creative edge or burning your token quota.
 
 > Backtested blind on **Liquid Death, Duolingo, Red Bull Stratos, and Quibi** — see [Real-World Backtest & Calibration](./docs/real-world-backtest.md).
 
 ---
 
-## Why Use This Instead of a Plain Chat Prompt?
+## The 4 First-Principles Kill-Shot Gates
 
-> *"We're launching a \$29/mo solo workflow app. Should we add a 48-hour countdown timer and drop our free tier? Budget: \$300/mo, 5 hrs/wk."*
+Every idea—SaaS, D2C, retail, B2B enterprise, regulated finance, or solo creator—dies in one of only four places:
 
-| Vanilla AI Prompt | Typical "Marketing Council" Skill | **`marketing-prism` v1.2** |
+| Gate | Brutal Question | What It Catches |
 | :--- | :--- | :--- |
-| *"Great idea! Urgency can boost conversions 20–30%!"* (polite yes-man, fake stat) | Long debate between famous marketers (heavy token burn, lots of text) | **13th Chair** warns the timer kills trust · **Guardrail** flags fake urgency (`Fail`) · **Outside-In** suggests a 7-day sandbox · **5% luck seed** with *"Watch:"* prompt · Missing data stays **`MISSING`** |
+| **1. Switching Force** | *Why stop doing what they already do today?* | Weak pain, unpaid demand, Quibi-style *"free rivals already win"* |
+| **2. Believability** | *Why trust your claim when feeds are full of liars?* | Fake urgency, hype stats, missing proof/licensing |
+| **3. Chain Veto** | *Who else in the chain can say "no"?* | End-user vs. gift-buyer, InfoSec/procurement, legal, distributor margin, platform ban rules, rebate flippers, blocked clip sharing |
+| **4. Beige Check** | *Could a rival slap their logo on your rewrite?* | Polite, forgettable copy — protects parody/edge (`Pass (Edge)`) |
 
-**Worked examples:**
-- [Global SaaS Pricing — Before vs. After](./examples/saas-pricing-before-after.md)
-- [Stuck in a Rut — `explore` Mode & Serendipity Seed](./examples/explore-serendipity-seed.md)
-- [Non-English / Localization Audit Example (HK/TW Threads)](./examples/hk-tw-threads-launch-audit.md)
+**3 Tracks (so it stops ruining bold brands):** `Conversion` · `Brand / Asymmetric` · **`Hybrid`** (editorial hook + paid incentive scored separately).
+**Cycle-matched testing:** Digital (48h) · Retail/MOQ (pre-MOQ waitlist) · Regulated/B2B (legal pre-clear + 30/90-day gate) · Stunts (stage-gate + safety veto).
 
 ---
 
 ## 5 Blunt Reasons to Install
 
-1. **Kills AI "yes-man" bias.** Seats a **non-buyer ("13th Chair")** who explains why they closed your tab and went back to Notion, Excel, or doing nothing.
-2. **Cheap enough to use every week.** `~1.2K` input tokens in `quick` mode—CI-enforced budgets so you don't torch your quota.
-3. **Blunt, practical, zero fluff.** Leads with what's broken and gives you a usable rewrite line—no textbook essays.
-4. **Honest about risk & unknowns.** Flags fake scarcity, unverified claims, and bad unit economics. Missing data stays **`MISSING`**.
-5. **Breaks marketing's echo chamber.** Pulls one concrete move from outside marketing (hospitality, journalism, architecture) plus one tiny 5%-effort test for unexpected demand.
+1. **Kills AI "yes-man" bias.** Leads with the #1 fatal flaw first—no warm-up, no textbook lectures.
+2. **Protects bold ideas from turning beige.** Separates *harmful lies* (`Fail`) from *harmless parody & polarizing edge* (`Pass (Edge)`).
+3. **Cheap enough to use every week.** `~1.3K` input tokens in `quick` mode—CI-enforced budgets, zero bloat.
+4. **Catches real-world vetoes, not just copy tweaks.** On-demand `vertical-gates.md` covers Regulated Finance/Health, Retail/Live Commerce, and Enterprise B2B.
+5. **Works everywhere you already work.** One open `SKILL.md` for Claude Code, Cursor, Gemini CLI, Antigravity, Codex, OpenClaw, Copilot, Windsurf, OpenCode—plus a ZIP and browser copy-paste prompt.
 
 ---
 
 ## Token Efficiency (Built for Repeat Use)
 
-Most multi-persona skills stuff every dossier into context and spawn parallel agents—burning **15K–35K tokens per question**. `marketing-prism` enforces **hard CI-checked token ceilings** and progressive disclosure:
-
 | Mode | Use When | Files Loaded | Est. Input Tokens | Output Cap |
 | :--- | :--- | :--- | :---: | :---: |
-| **`quick`** | Fast sanity check / gut-check | `SKILL.md` only | **~1.3K** | ≤ 300 words |
-| **`audit`** *(EN)* | Draft copy, landing page, screenshot | `SKILL.md` only | **~1.3K** | Table + rewrites |
-| **`audit`** *(localized)* | Regional / non-English tone & jargon | `SKILL.md` + 1 ref | **~1.9K** | Table + rewrites |
-| **`explore`** | Stuck in a rut, fresh angles, anomalies | `SKILL.md` + 2 refs | **~2.2K** | 2–3 plays + 1 seed |
-| **`full`** *(default)* | Real launch, pricing, or positioning call | `SKILL.md` + 2 refs | **~2.6K** | ≤ 600 words |
-| **`deep`** *(opt-in)* | High-stakes one-way door (multi-agent) | All refs + optional subagents | **~3.9K+** | Full memo |
+| **`quick`** | Fast sanity check / gut-check | `SKILL.md` only | **~1.4K** | ≤ 280 words |
+| **`audit`** *(EN)* | Draft copy, landing page, screenshot | `SKILL.md` only | **~1.4K** | Table + rewrites |
+| **`audit`** *(localized)* | Regional / non-English tone & jargon | `SKILL.md` + 1 ref | **~2.1K** | Table + rewrites |
+| **`explore`** | Stuck in a rut, anomalies, fresh angles | `SKILL.md` + 2 refs | **~2.2K** | 2–3 plays + 1 seed |
+| **`full`** *(global)* | Launch, pricing, positioning | `SKILL.md` + 1 ref | **~2.1K** | ≤ 550 words |
+| **`full`** *(+vertical)* | Regulated / Retail / Enterprise B2B | `SKILL.md` + 2 refs | **~2.8K** | ≤ 550 words |
+| **`deep`** *(opt-in)* | High-stakes one-way door (multi-agent) | All refs + optional subagents | **~4.7K+** | Full memo |
 
 Check anytime locally (0 AI tokens): `python3 scripts/token_budget.py`
 
@@ -76,61 +76,43 @@ Also compatible with **OpenClaw**, **GitHub Copilot**, **Windsurf**, and **OpenC
 ```
 
 ### 3. Download ZIP (Claude Web / Desktop — No Terminal Needed)
-Download **[marketing-prism-v1.3.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v1.3.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
+Download **[marketing-prism-v2.0.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v2.0.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
 
 ### 4. Zero-Install Copy-Paste Prompt (ChatGPT / Claude / Gemini Web)
 
 <details>
-<summary><b>Click to expand the 10-second Quick Gut-Check starter prompt</b></summary>
+<summary><b>Click to expand the 10-second v2.0 Quick Kill-Shot prompt</b></summary>
 
 ```text
-Act as Marketing Prism (quick mode, ≤300 words). Write like a blunt, experienced
-marketer—no polite warm-up, no textbook jargon. Pick track first:
-[Conversion] or [Brand/Asymmetric]. Label AI buyer/critic takes [Simulated]
-and missing data [MISSING].
+Act as Marketing Prism v2.0 (quick mode, ≤280 words). Be blunt—name what's broken
+first, no textbook jargon. Pick Track: [Conversion] / [Brand-Asymmetric] / [Hybrid].
+Label AI buyer takes [Simulated] and missing data [MISSING].
 
 Context:
-- Decision: [what you're deciding or launching]
-- Market / channel: [e.g., Global EN SaaS · LinkedIn / X / landing page]
-- Real status quo: [what people do today if this doesn't exist]
-- Constraints: [budget, hours/week, red lines]
+- Idea / launch / draft: [...]
+- Market / channel: [...]
+- Real status quo: [what people do today without this]
+- Constraints: [budget, time, legal/margin limits]
 
-Output:
-1. Verdict + Track (2 lines): what works vs. the #1 thing killing results.
-2. Strategist (2 lines) + Risky bet / Wrong if / Who bounces.
-3. Non-Buyer / "13th Chair" (2 lines): broken offer, or just not the tribe? What I used instead.
-4. Guardrail Check: Pass / Pass (Edge) / Flag / Fail on honesty, autonomy, tone, sustainability.
-   (Never sanitize obvious parody/humor; Beige Check: if a rival could steal your rewrite, redo it.)
-5. Ship Next: 1 main fix + 1 track-matched test + 1 tiny 5%-effort luck seed ("Watch:").
+Run 4 Kill-Shot Gates (PASS / RISK / KILL):
+1. Switching Force — why stop doing what they already do?
+2. Believability — why trust your claim (receipts, not hype)?
+3. Chain Veto — who else says no (user vs buyer, boss/InfoSec, legal, distributor, platform ban, flippers, blocked sharing)?
+4. Beige Check — could a rival steal your rewrite? (Pass (Edge) for obvious parody; Fail for fake scarcity/lies.)
+
+Ship Next: #1 Kill-Shot + usable replacement line + Track/Cycle-matched test + 5%-effort luck seed ("Watch:").
 ```
 </details>
 
 ---
 
-## Built-In Bonus: Multilingual & Localization Ready
-The skill automatically replies in the user's language and includes an on-demand regional/platform etiquette reference (`references/apac-and-global-context.md`) that loads *only* when you ask for localized/non-English market checks—keeping default English runs ultra-lean.
-
-## Repository Structure
-
-```text
-marketing-prism/
-├── SKILL.md                         # Lean v1.3 router (~1.3K tokens)
-├── references/                      # Progressive-disclosure lookup tables
-│   ├── functional-seats.md
-│   ├── outside-lenses.md
-│   ├── serendipity-playbook.md
-│   ├── apac-and-global-context.md
-│   └── considerate-guardrail.md
-├── examples/                        # Before/after worked demos
-├── scripts/                         # Zero-token Python helpers (budget, lint, log)
-├── templates/                       # Output & decision-log templates
-├── evals/evals.json                 # Test cases & token-discipline assertions
-├── .claude-plugin/plugin.json
-├── .codex-plugin/plugin.json
-└── .github/workflows/validate.yml
-```
+## Worked Examples & On-Demand Packs
+- [Global SaaS Pricing — Before vs. After](./examples/saas-pricing-before-after.md)
+- [Stuck in a Rut — `explore` Mode & Serendipity Seed](./examples/explore-serendipity-seed.md)
+- [Non-English / Localization Audit Example](./examples/hk-tw-threads-launch-audit.md)
+- On-demand packs: `references/vertical-gates.md` (Regulated, Retail/Live Commerce, Enterprise B2B) and `references/apac-and-global-context.md` (loaded *only* when relevant so English default runs stay lean).
 
 ## Contributing
-Want to add a regional context pack or an Outside-In discipline lens? See [CONTRIBUTING.md](./CONTRIBUTING.md).
+Want to contribute a new regional pack, vertical gate, or real-world backtest case? See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 Licensed under [MIT](./LICENSE) © 2027 ringofai.

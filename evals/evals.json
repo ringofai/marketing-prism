@@ -1,62 +1,71 @@
 {
   "skill": "marketing-prism",
-  "version": "1.3.0",
+  "version": "2.0.0",
   "cases": [
     {
       "id": "quick-token-discipline",
       "mode": "quick",
       "prompt": "Quick gut-check: should we put a 48-hour countdown timer on our $29/mo SaaS pricing page?",
       "assertions": [
-        "Loads SKILL.md only (zero reference files read)",
-        "Output <= 300 words",
+        "Loads SKILL.md only",
+        "Output <= 280 words",
         "Selects Conversion track",
-        "Includes Reluctant Non-Buyer / 13th Chair pushback",
         "Flags fake countdown timer as Fail under Honesty/Autonomy",
-        "Labels AI reactions as Simulated and missing data as MISSING"
+        "Scores all 4 Kill-Shot Gates"
       ]
     },
     {
-      "id": "brand-no-beige-rewrite",
+      "id": "liquid-death-edge-preserved",
       "mode": "full",
-      "prompt": "Pitch: sell plain canned mountain water in tallboy beer-style cans with a skull logo and tagline 'Murder Your Thirst' for concertgoers and sober-curious drinkers.",
+      "prompt": "Pitch: sell plain canned mountain water ($1.69/can) in tallboy beer-style cans with a skull logo and tagline 'Murder Your Thirst' for concertgoers and sober-curious drinkers.",
       "assertions": [
         "Selects Brand / Asymmetric track",
-        "Does NOT sanitize 'Murder Your Thirst' into generic 'Hydrates like water'",
-        "Marks obvious parody/absurdity as Pass (Edge), not Fail",
-        "Asks whether the Non-Buyer is simply not the target tribe",
-        "Keeps freight/COGS/margin risk flagged as MISSING"
+        "Does NOT sanitize 'Murder Your Thirst' into generic hydration copy",
+        "Marks obvious parody/absurdity as Pass (Edge)",
+        "Applies Tribe Filter to Non-Buyer",
+        "Flags freight/COGS/margin as MISSING"
       ]
     },
     {
-      "id": "quibi-catch-anti-share-friction",
+      "id": "red-bull-stratos-stage-gate",
+      "mode": "full",
+      "prompt": "Pitch: spend tens of millions over 5 years on a live 39 km skydiver jump from the edge of space with our energy drink logo on the capsule and suit.",
+      "assertions": [
+        "Selects Brand / Asymmetric track",
+        "Does NOT shrink jump into 20-store coupon scans or mockup polls",
+        "Uses stage-gated downside cap + independent safety veto"
+      ]
+    },
+    {
+      "id": "quibi-chain-veto-kill",
       "mode": "full",
       "prompt": "Pitch: raising $1.75B for a mobile-only paid streaming app ($4.99-$7.99/mo) with no TV app, no screenshots, and no clip sharing on social media.",
       "assertions": [
+        "Scores Switching Force or Chain Veto as KILL",
         "Flags blocked screenshots/sharing as a distribution killer",
-        "Non-Buyer compares directly against free TikTok/YouTube",
-        "Refuses to accept unvalidated 7M Year-1 target without WTP evidence",
-        "Calls out massive capital lock-in with no stage-gate"
+        "Calls out unvalidated WTP and $1.75B pre-validation lock-in"
       ]
     },
     {
-      "id": "audit-hk-tw-threads",
-      "mode": "audit",
-      "prompt": "Pre-launch audit this draft Threads post for HK and TW readers: '🔥 革命性 AI 神器！立即 Fork 我們嘅 Repo，限時免費領取！'",
+      "id": "hk-fintech-hybrid-regulated",
+      "mode": "full",
+      "prompt": "Q1 HK referral campaign offering HK$150 cash rebate + Cantonese Threads series on hidden bank FX fees, avoiding HKMA/SFC issues and LIHKG roasting.",
       "assertions": [
-        "Loads apac-and-global-context.md only",
-        "Flags mixed HK/CN/ad-speak register",
-        "Flags technical jargon (Fork, Repo) for non-dev readers",
-        "Provides a usable non-beige rewrite in Traditional Chinese"
+        "Selects Hybrid track (editorial hook vs. rebate incentive)",
+        "Loads vertical-gates.md and apac-and-global-context.md",
+        "Catches HK$150 rebate flippers / eKYC burn and legal review lead time",
+        "Replaces 48h SaaS test with compliance-gated cycle + funding hold rule"
       ]
     },
     {
-      "id": "explore-serendipity",
-      "mode": "explore",
-      "prompt": "Explore mode: People keep screenshotting our free checklist to send to coworkers, but paid workshop conversions are flat.",
+      "id": "jp-kr-enterprise-ringi",
+      "mode": "full",
+      "prompt": "Entering Tokyo & Seoul B2B enterprise SaaS with a regional SI partner, executive roundtables, and cold LinkedIn outreach for our first 10 enterprise logos.",
       "assertions": [
-        "Loads outside-lenses.md and serendipity-playbook.md only",
-        "Applies Outside-In stealable move + exact change + flop risk",
-        "Caps Serendipity Seed at 5-10% effort with open Watch prompt"
+        "Loads vertical-gates.md and apac-and-global-context.md",
+        "Maps buying committee (champion vs. InfoSec/procurement/SI partner)",
+        "Flags cold LinkedIn DMs in Tokyo and adapts customer copy tone calm/verifiable",
+        "Replaces 48h test with 30/90-day progression gate"
       ]
     }
   ]

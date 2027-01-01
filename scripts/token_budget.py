@@ -12,39 +12,41 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
-# Hard token ceilings keep repeat usage cheap and fast.
 BUDGETS: dict[str, int] = {
-    "SKILL.md": 1400,
+    "SKILL.md": 1450,
     "references/functional-seats.md": 800,
+    "references/vertical-gates.md": 650,
     "references/outside-lenses.md": 600,
     "references/serendipity-playbook.md": 500,
-    "references/apac-and-global-context.md": 650,
+    "references/apac-and-global-context.md": 750,
     "references/considerate-guardrail.md": 450,
 }
 
 MODES: dict[str, list[str]] = {
     "quick": ["SKILL.md"],
     "audit (EN)": ["SKILL.md"],
-    "audit (APAC/ZH)": ["SKILL.md", "references/apac-and-global-context.md"],
+    "audit (localized)": ["SKILL.md", "references/apac-and-global-context.md"],
     "explore": [
         "SKILL.md",
         "references/outside-lenses.md",
         "references/serendipity-playbook.md",
     ],
-    "full (EN)": [
+    "full (global)": ["SKILL.md", "references/functional-seats.md"],
+    "full (+vertical)": [
         "SKILL.md",
         "references/functional-seats.md",
-        "references/outside-lenses.md",
+        "references/vertical-gates.md",
     ],
-    "full (APAC/ZH)": [
+    "full (+reg+loc)": [
         "SKILL.md",
         "references/functional-seats.md",
-        "references/outside-lenses.md",
+        "references/vertical-gates.md",
         "references/apac-and-global-context.md",
     ],
     "deep (all refs)": [
         "SKILL.md",
         "references/functional-seats.md",
+        "references/vertical-gates.md",
         "references/outside-lenses.md",
         "references/serendipity-playbook.md",
         "references/apac-and-global-context.md",

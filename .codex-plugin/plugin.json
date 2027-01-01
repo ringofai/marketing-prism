@@ -1,7 +1,7 @@
 {
   "name": "marketing-prism",
-  "version": "1.3.0",
-  "description": "Stop AI from politely blessing weak marketing ideas—or turning bold ones beige. Token-light (~1.3K tok) Dual-Track stress test (Conversion vs. Brand/Asymmetric) calibrated on real campaigns.",
+  "version": "2.0.0",
+  "description": "First-principles pre-launch marketing stress test (~1.4K tok). Finds the #1 reason strangers ignore, distrust, or veto your idea before you build or spend—with Dual/Hybrid tracks and on-demand vertical gates.",
   "author": "ringofai",
   "repository": "https://github.com/ringofai/marketing-prism",
   "license": "MIT",

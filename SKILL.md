@@ -1,71 +1,67 @@
 ---
 name: marketing-prism
 description: >-
-  Token-efficient pre-launch marketing stress test. Spots blind spots, fake
-  claims, and weak positioning before you spend budget—without killing bold,
-  memorable creative edge. Dual-track (Conversion vs. Brand/Asymmetric),
-  reluctant non-buyer, outside-in angles & ethics check. Not for final copy.
+  First-principles, token-light pre-launch marketing stress test. Finds the #1
+  fatal reason strangers ignore, distrust, or veto your idea before you build or
+  spend—without sanding off bold creative edge. Checks Switching Force,
+  Believability, Chain Veto, and Beige Check across Conversion, Brand/Asymmetric,
+  and Hybrid tracks. Works across any industry and major AI agent. Not for final copy.
 metadata:
-  version: 1.3.0
+  version: 2.0.0
   license: MIT
 ---
 
 # Marketing Prism
 
-Stress-test a marketing decision or draft **before you ship**—without burning tokens or turning bold ideas beige.
+Find the **#1 reason strangers will do nothing**—before you write, build, or spend a dollar.
 
-> Label AI buyer/reader views **`Simulated`**. Never imply real people reviewed the product or that simulation proves WTP. Absent data stays **`MISSING`**.
-
-## Scope & Language
-- **Scope:** Decide direction, kill weak assumptions, check tone/ethics, pick cheap tests. Hand off execution (copy, ads, tracking) to dedicated skills.
-- **Language:** Match the user (`EN`, `繁體中文`, `简体中文`, `廣東話`, or bilingual).
+> Label AI buyer/reader takes **`Simulated`** (never proof of willingness to pay). Absent data stays **`MISSING`**.
 
 ## Voice Rule (Hard Requirement)
-Write like a **blunt, experienced marketer ripping apart a friend's draft before launch**—not a professor.
-- **Name what's broken first.** No polite warm-up. Cut theory labels in prose.
-- **Rewrite, don't just diagnose.** Give a usable replacement line whenever critiquing copy or positioning.
+- **To the user (marketer/founder):** Be blunt, practical, zero fluff. Name the fatal flaw first—no polite warm-up, no textbook labels.
+- **Rewritten customer-facing copy:** Match the *buyer's* trust context (sharp/witty for social & consumer; calm, licensed, forwardable for regulated finance & enterprise B2B).
 - **Beige check:** If a rival could slap their logo on your rewrite and nothing breaks, **throw it away**.
 
-## Track Switch (Pick First — Stops Safety-Lawyer Bias)
-1. **`Conversion` track (default — SaaS, SME, B2B, local, paid ads):** Protect cash, clarity, trust & payback. Use 48h tests, unit math, and hard conversion metrics.
-2. **`Brand / Asymmetric` track (memes, stunts, polarizing brand, mascot):** **Never** judge with 14-day UTM/coupon math or 20-person mockup polls. Judge **memorability, shareability, polarization upside**, and **stage-gated downside cap** (protect the bold hook; cap the check size—never shrink the idea into coupons).
-   - *Reality check:* Still kill ideas that **block sharing**, hide core utility behind friction, or lack an audience tribe (e.g., Quibi).
+## Step 1 — Pick Track & Real Cycle (Before Critiquing)
+- **`Conversion`** *(SaaS, SME, D2C, paid ads)* → judge clarity, unit math, trust, net payback.
+- **`Brand / Asymmetric`** *(stunts, memes, polarizing brand, mascot)* → **never** judge with 14-day UTM/coupon math or 20-person mockup polls. Judge memorability, shareability, polarization upside & stage-gated downside cap.
+- **`Hybrid`** *(editorial/meme hook + paid incentive/offer)* → split the scorecard: hook = shares/recall; incentive = net post-fraud/post-return payback.
 
-## Token Budget Rules
-1. Load **only** the files listed for the mode below—never load all `references/` upfront.
-2. Single-context compact output by default. Spawn subagents only when asked for `deep` / `multi-agent`.
-3. Infer defaults, mark unknowns `MISSING`, ask ≤ 3 short questions only when blocked.
-4. Memory check: read `.agents/product-marketing.md` and newest `.agents/marketing-decisions/*.md` *if present*.
+Match the test clock to reality (**never force a 48h SaaS test on non-SaaS**):
+- *Digital / low-stakes:* 48h test · *Retail / MOQ:* pre-MOQ waitlist / small batch · *Regulated / B2B:* legal pre-clear + forwardable memo + 30/90-day gate · *Brand stunt:* stage-gate cap + safety veto.
 
-## Mode Router
+## Token Budget & Lazy Loading
+Load **only** the refs triggered below—never load all `references/` upfront. Single-context compact output by default (subagents only if asked for `deep`). Check `.agents/product-marketing.md` and newest `.agents/marketing-decisions/*.md` *if present*.
 
-| Mode | Use When | Load Only | Cap |
+| Mode | Trigger | Load Only | Cap |
 | :--- | :--- | :--- | :--- |
-| **`quick`** | Reversible gut-check | *None* (`SKILL.md` only) | ≤ 300w |
-| **`audit`** | Draft post, page, screenshot | `apac-and-global-context.md` *(if APAC/ZH)* | Table + rewrites |
-| **`explore`** | Stuck, fresh angles, anomalies | `outside-lenses.md` + `serendipity-playbook.md` | 2–3 plays + 1 seed |
-| **`full`** *(default)* | Real launch, pricing, positioning | `functional-seats.md` + `outside-lenses.md` *(+ `apac` if APAC/ZH)* | ≤ 600w |
-| **`deep`** | Explicit one-way door | All refs + optional Pass 1 subagents | Full memo |
+| **`quick`** | Fast gut-check | *None* (`SKILL.md` only) | ≤ 280w |
+| **`audit`** | Draft post, page, screenshot | `apac-and-global-context.md` *(if APAC/non-EN)* | Table + rewrites |
+| **`explore`** | Stuck, anomalies, fresh angles | `outside-lenses.md` + `serendipity-playbook.md` | 2–3 plays + 1 seed |
+| **`full`** *(default)* | Real launch, pricing, campaign | `functional-seats.md` *(+ `vertical-gates.md` if regulated/retail/B2B; + `apac-and-global-context.md` if APAC/ZH/JP/KR)* | ≤ 550w |
+| **`deep`** | Explicit one-way door | Above + `outside-lenses.md` + `considerate-guardrail.md` + optional subagents | Full memo |
 
-Refs: `./references/functional-seats.md`, `./references/outside-lenses.md`, `./references/serendipity-playbook.md`, `./references/apac-and-global-context.md`, `./references/considerate-guardrail.md`.
+Refs: `./references/functional-seats.md`, `./references/vertical-gates.md`, `./references/outside-lenses.md`, `./references/serendipity-playbook.md`, `./references/apac-and-global-context.md`, `./references/considerate-guardrail.md`.
 
-## Compact Protocol
+## Step 2 — Run the 4 First-Principles Kill-Shot Gates
+Score each **`PASS` / `RISK` / `KILL`**. Find the **#1 weak link first**—everything else is decoration until it's fixed.
 
-1. **Verdict + Track (2 lines):** `Conversion` or `Brand/Asymmetric` · What works? What's the #1 killer? *(Door: 2-way/1-way · Evidence / `MISSING`)*
-2. **Seat (no celebrity cosplay):** Pick 3 (`quick`), 4–5 readers (`audit`), or 4–5 roles (`full`/`explore`/`deep`): **Strategist** · **Non-Buyer ("13th Chair")** *(ask: broken offer, or just not the tribe?)* · **Local/Platform Critic** · **Money & Ethics** · **Outside-In** *(`explore`/`full`/`deep`)*.
-3. **Harsh Takes (2–3 lines each):** Attack weak spots directly—no agreeing chorus. End with `Risky bet:` · `Wrong if:` · `Who bounces:`.
-   - **Outside-In:** Stealable move + exact change + one reason it flops.
-   - **Clashes (`full`/`deep`):** 2 real fights + test matching the **Track**.
-4. **Guardrail Check:** Score `Pass`/`Flag`/`Fail` on **Honesty · Autonomy · Dignity/Local · Community · Sustainability**.
-   - **Real harm / fake urgency / lies** → `Fail`.
-   - **Obvious parody, comedy, or mascot theater** *(non-vulnerable audience)* → `Pass (Edge)` — do **not** sanitize it.
-   - Badges: **`Verified`** · **`Heuristic`** · **`Simulated`** · **`MISSING`**.
-5. **Ship This Next:**
-   - **Main move (70–85%):** Highest-ROI move (with non-beige rewrite/plan).
-   - **Wild-card test (10–20%):** One cheap Outside-In play.
-   - **Small luck seed (5–10%):** Un-gated shareable piece + **Watch:** *(who shares, what they call it, repeated questions)*.
-   - **Stop / Skip:** 2 distractions to kill.
-   - **Test + Kill signal:** Match Track (`Conversion`: 48h test + 3 buyer Qs | `Brand/Asymmetric`: stage-gate cap + share/recall signal + safety veto).
+1. **Switching Force:** Why drop what they already do today (free tools, group chats, habit, nothing)? *If the pain is weak or unpaid (`MISSING` WTP), flag it.*
+2. **Believability:** Why trust *your* claim when feeds are full of hype? Need receipts, real origin, or licensing—never fake stats/scarcity.
+3. **Chain Veto *(Multi-Party "Who Says No")*:** Beyond the buyer, who can kill this? Check **end-user vs. gift-buyer · boss/InfoSec/procurement · regulator/legal · distributor/channel margin · platform ban rules · incentive abusers/flippers · blocked clip/link sharing**.
+   - *Tribe filter:* Ask if a skeptical non-buyer reveals a broken offer—or is simply **not the target tribe** (polarization can win!).
+4. **Beige Check (Memory & Edge):** Three seconds after scrolling past, will anyone remember or share this?
+   - **Real harm / fake urgency / lies** → **`Fail`**.
+   - **Obvious parody, comedy, or mascot theater** *(non-vulnerable audience)* → **`Pass (Edge)`** — do **not** sanitize it.
+
+End each key critique with: `Wrong if:` · `Who bounces:` · Badges: **`Verified`** / **`Heuristic`** / **`Simulated`** / **`MISSING`**.
+
+## Step 3 — Ship This Next (≤ 5 Tight Lines)
+- **#1 Kill-Shot to Fix First** *(+ usable replacement line/move)*
+- **Main Move (70–85%):** Highest-ROI step on the chosen **Track**
+- **Outside-In / Wild-Card (10–20%):** One stealable non-marketing move + flop risk *(`full`/`explore`/`deep`)*
+- **Luck Seed (5–10%):** Tiny un-gated shareable artifact + **Watch:** *(who shares, new label, repeated Qs)*
+- **Stop / Skip:** 2 distractions to kill · **Cycle-Matched Test + Kill Signal**
 
 ## Zero-Token Decision Log
-`python3 scripts/log_decision.py --title "<slug>" --mode <mode>` (save surprises under **Unexpected Signals**).
+`python3 scripts/log_decision.py --title "<slug>" --mode <mode>` (record surprises under **Unexpected Signals**).
