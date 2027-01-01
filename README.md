@@ -1,47 +1,55 @@
 # Marketing Prism
 
 [![Validate Skill](https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg)](https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml)
-[![Version](https://img.shields.io/badge/version-1.1.0-blue)](https://github.com/ringofai/marketing-prism/releases)
+[![Version](https://img.shields.io/badge/version-1.2.0-blue)](https://github.com/ringofai/marketing-prism/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
-[![Token Budget](https://img.shields.io/badge/quick_mode-~1.1K_input_tokens-brightgreen)](#token-efficiency-built-for-repeat-use)
+[![Token Budget](https://img.shields.io/badge/quick_mode-~1.2K_input_tokens-brightgreen)](#token-efficiency-built-for-repeat-use)
 
-**Stress-test your launch, pricing, positioning, or post *before* you spend budget—in ~1.1K input tokens.**
+**Stop letting AI tell you a weak marketing idea is "great."**
 
-One question enters; multiple distinct wavelengths come out: **strategy**, the **reluctant non-buyer ("13th Chair")**, a **Global / APAC cultural critic**, **economics & ethics guardrails**, an **outside-discipline transfer**, and a bounded **serendipity seed**.
-
-> 讓 AI 不再只是客氣說「方向很好」。在發佈、定價或投廣告前，用**最少 token**拉進「看了價錢卻沒買的客人」、Global / APAC 華語語境檢查、跨領域視角與低成本意外發現種子。
+Run your launch, pricing, positioning, or draft past a **reluctant non-buyer ("13th Chair")**, blunt critique, ethics check, and outside-industry angle *before* you spend money—in **~1.2K input tokens**.
 
 ---
 
-## See the Difference in 10 Seconds
+## Why Use This Instead of a Plain Chat Prompt?
 
-> *"We're launching a \$29/mo solo workflow app. Should we add a 48-hour countdown timer and remove our free tier? Budget: \$300/mo, 5 hrs/wk."*
+> *"We're launching a \$29/mo solo workflow app. Should we add a 48-hour countdown timer and drop our free tier? Budget: \$300/mo, 5 hrs/wk."*
 
-| Vanilla AI Prompt | `marketing-council` (Celebrity Board) | **`marketing-prism` v1.1** |
+| Vanilla AI Prompt | Typical "Marketing Council" Skill | **`marketing-prism` v1.2** |
 | :--- | :--- | :--- |
-| *"Great idea! Urgency can boost conversions 20–30%!"* (sycophantic, fabricated stat) | 3–5 famous Western marketers debate offers & funnels (higher token cost, US-centric) | **13th Chair** warns timer kills trust · **Guardrail** flags fake urgency (`Fail`) · **Hospitality** lens suggests a 7-day sandbox · **5% Serendipity Seed** with *"Watch for"* prompt · Missing data marked **`MISSING`** |
+| *"Great idea! Urgency can boost conversions 20–30%!"* (polite yes-man, fake stat) | Long debate between famous marketers (heavy token burn, lots of text) | **13th Chair** warns the timer kills trust · **Guardrail** flags fake urgency (`Fail`) · **Outside-In** suggests a 7-day sandbox · **5% luck seed** with *"Watch:"* prompt · Missing data stays **`MISSING`** |
 
-**Full worked examples:**
+**Worked examples:**
 - [Global SaaS Pricing — Before vs. After](./examples/saas-pricing-before-after.md)
-- [Bilingual HK/TW Threads Launch — `audit` Mode](./examples/hk-tw-threads-launch-audit.md)
 - [Stuck in a Rut — `explore` Mode & Serendipity Seed](./examples/explore-serendipity-seed.md)
+- [Non-English / Localization Audit Example (HK/TW Threads)](./examples/hk-tw-threads-launch-audit.md)
+
+---
+
+## 5 Blunt Reasons to Install
+
+1. **Kills AI "yes-man" bias.** Seats a **non-buyer ("13th Chair")** who explains why they closed your tab and went back to Notion, Excel, or doing nothing.
+2. **Cheap enough to use every week.** `~1.2K` input tokens in `quick` mode—CI-enforced budgets so you don't torch your quota.
+3. **Blunt, practical, zero fluff.** Leads with what's broken and gives you a usable rewrite line—no textbook essays.
+4. **Honest about risk & unknowns.** Flags fake scarcity, unverified claims, and bad unit economics. Missing data stays **`MISSING`**.
+5. **Breaks marketing's echo chamber.** Pulls one concrete move from outside marketing (hospitality, journalism, architecture) plus one tiny 5%-effort test for unexpected demand.
 
 ---
 
 ## Token Efficiency (Built for Repeat Use)
 
-Most multi-persona skills stuff every dossier into context and spawn parallel agents—burning **15K–35K tokens per question** and killing weekly repeat use. `marketing-prism` enforces **hard CI-checked token ceilings** and progressive disclosure (down **61%** in `SKILL.md` and **64%** across all refs from v1.0):
+Most multi-persona skills stuff every dossier into context and spawn parallel agents—burning **15K–35K tokens per question**. `marketing-prism` enforces **hard CI-checked token ceilings** and progressive disclosure:
 
 | Mode | Use When | Files Loaded | Est. Input Tokens | Output Cap |
 | :--- | :--- | :--- | :---: | :---: |
-| **`quick`** | Fast sanity check / gut-check | `SKILL.md` only | **~1.1K** | ≤ 350 words |
-| **`audit`** *(EN)* | Pre-launch copy, page, screenshot | `SKILL.md` only | **~1.1K** | Friction table |
-| **`audit`** *(APAC/ZH)* | HK/TW/CN/SG/MY copy & platform tone | `SKILL.md` + 1 ref | **~1.6K** | Friction table |
-| **`explore`** | Stuck in a rut, fresh angles, anomalies | `SKILL.md` + 2 refs | **~1.9K** | 2–3 collisions + 1 seed |
-| **`full`** *(default)* | Real launch, pricing, or positioning call | `SKILL.md` + 2 refs *(+1 if APAC)* | **~2.3–2.9K** | ≤ 750 words |
-| **`deep`** *(opt-in)* | High-stakes one-way door (multi-agent) | All refs + optional subagents | **~3.6K+** | Full memo |
+| **`quick`** | Fast sanity check / gut-check | `SKILL.md` only | **~1.2K** | ≤ 300 words |
+| **`audit`** *(EN)* | Draft copy, landing page, screenshot | `SKILL.md` only | **~1.2K** | Table + rewrites |
+| **`audit`** *(localized)* | Regional / non-English tone & jargon | `SKILL.md` + 1 ref | **~1.7K** | Table + rewrites |
+| **`explore`** | Stuck in a rut, fresh angles, anomalies | `SKILL.md` + 2 refs | **~2.0K** | 2–3 plays + 1 seed |
+| **`full`** *(default)* | Real launch, pricing, or positioning call | `SKILL.md` + 2 refs | **~2.4K** | ≤ 600 words |
+| **`deep`** *(opt-in)* | High-stakes one-way door (multi-agent) | All refs + optional subagents | **~3.7K+** | Full memo |
 
-Verify anytime locally (zero AI tokens): `python3 scripts/token_budget.py`
+Check anytime locally (0 AI tokens): `python3 scripts/token_budget.py`
 
 ---
 
@@ -59,7 +67,7 @@ npx skills add ringofai/marketing-prism
 ```
 
 ### 3. Download ZIP (Claude Web / Desktop — No Terminal Needed)
-Download **[marketing-prism-v1.1.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v1.1.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
+Download **[marketing-prism-v1.2.0.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v1.2.0.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)) and upload under **Customize → Skills / Plugins**.
 
 ### 4. Zero-Install Copy-Paste Prompt (ChatGPT / Claude / Gemini Web)
 
@@ -67,59 +75,51 @@ Download **[marketing-prism-v1.1.0.zip](https://github.com/ringofai/marketing-pr
 <summary><b>Click to expand the 10-second Quick Gut-Check starter prompt</b></summary>
 
 ```text
-Act as Marketing Prism (quick mode, ≤350 words). Do NOT agree by default.
-Label AI buyer/critic takes [Simulated] and unavailable data [MISSING].
+Act as Marketing Prism (quick mode, ≤300 words). Write like a blunt, experienced
+marketer—no polite warm-up, no textbook jargon. Label AI buyer/critic takes
+[Simulated] and missing data [MISSING].
 
 Context:
 - Decision: [what you're deciding or launching]
-- Market / language / platform: [e.g., Global EN, TW/HK 繁體中文 · Threads]
+- Market / channel: [e.g., Global EN SaaS · LinkedIn / X / landing page]
 - Real status quo: [what people do today if this doesn't exist]
-- Constraints: [budget, hours/week, ethical red lines]
+- Constraints: [budget, hours/week, red lines]
 
 Output:
-1. Strategy Take (2 lines) + Shakiest assumption / Flip if / Cost.
-2. Reluctant Non-Buyer / "13th Chair" (2 lines): why I still didn't buy & what I used instead.
-3. Cultural & Ethics Check: Pass / Flag / Fail on honesty, buyer autonomy, tone/jargon, sustainability.
-4. One cheapest 48-hour test + one 5%-effort generous Serendipity Seed (with "Watch for:" prompt).
+1. Verdict First (2 lines): what works vs. the #1 thing killing results.
+2. Strategist (2 lines) + Risky bet / Wrong if / Who bounces.
+3. Non-Buyer / "13th Chair" (2 lines): why I closed the tab & what I used instead.
+4. Guardrail Check: Pass / Flag / Fail on honesty, autonomy, tone, sustainability (+ rewrite if Flag/Fail).
+5. Ship Next: 1 main fix + 1 cheapest 48h test + 1 tiny 5%-effort luck seed ("Watch:").
 ```
 </details>
 
 ---
 
-## What Makes It Different
-- **Functional seats, not celebrity cosplay:** Strategy · Reluctant Non-Buyer (13th Chair) · Cultural/APAC Critic · Economics & Capacity · Ethics Guardian · Outside-In.
-- **Global + APAC & Chinese-language aware:** Distinct register and etiquette guides for HK/Cantonese, TW Traditional, CN Simplified, SG/MY, Threads, Xiaohongshu (小紅書), WeChat, LINE, WhatsApp, LIHKG/PTT/Dcard, and LinkedIn.
-- **Interdisciplinary rigor (no metaphor soup):** Every Outside-In lens requires `Mechanism` · `Transfer` · `Where it breaks`.
-- **Serendipitous Discovery:** Anomaly mining, collision hypotheses, and a **70–85% Core / 10–20% Outside-In / 5–10% Serendipity Seed** split.
-- **Honesty badges:** **`Verified`** · **`Heuristic`** · **`Simulated`** · **`MISSING`** — never pretends AI simulation proves willingness to pay.
-- **Zero-token local helpers:** `scripts/token_budget.py`, `scripts/validate_skill.py`, and `scripts/log_decision.py` (scaffolds `.agents/marketing-decisions/` memory logs with an `Unexpected Signals / Happy Accidents` section).
-
----
+## Built-In Bonus: Multilingual & Localization Ready
+The skill automatically replies in the user's language and includes an on-demand regional/platform etiquette reference (`references/apac-and-global-context.md`) that loads *only* when you ask for localized/non-English market checks—keeping default English runs ultra-lean.
 
 ## Repository Structure
 
 ```text
 marketing-prism/
-├── SKILL.md                         # Lean v1.1 router (~1.0K tokens)
+├── SKILL.md                         # Lean v1.2 router (~1.2K tokens)
 ├── references/                      # Progressive-disclosure lookup tables
 │   ├── functional-seats.md
 │   ├── outside-lenses.md
 │   ├── serendipity-playbook.md
 │   ├── apac-and-global-context.md
 │   └── considerate-guardrail.md
-├── examples/                        # Real before/after worked demos
+├── examples/                        # Before/after worked demos
 ├── scripts/                         # Zero-token Python helpers (budget, lint, log)
 ├── templates/                       # Output & decision-log templates
 ├── evals/evals.json                 # Test cases & token-discipline assertions
-├── docs/top-10-growth-playbook.md   # Distribution, directory & launch kit
 ├── .claude-plugin/plugin.json
 ├── .codex-plugin/plugin.json
 └── .github/workflows/validate.yml
 ```
 
----
-
-## Contributing & Growth
-Want to add a regional context pack (Japan, Korea, SEA, EU, LatAm) or a new Outside-In discipline lens? See [CONTRIBUTING.md](./CONTRIBUTING.md).
+## Contributing
+Want to add a regional context pack or an Outside-In discipline lens? See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 Licensed under [MIT](./LICENSE) © 2027 ringofai.

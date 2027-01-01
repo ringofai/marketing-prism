@@ -1,7 +1,7 @@
 {
   "name": "marketing-prism",
-  "version": "1.1.0",
-  "description": "Token-efficient pre-launch marketing stress test with functional seats, Global + APAC/Chinese-language norms, interdisciplinary transfer, and serendipity seeds.",
+  "version": "1.2.0",
+  "description": "Stop AI from politely blessing weak marketing ideas. Token-efficient (~1.2K tokens) pre-launch stress test with a reluctant non-buyer, blunt critiques, outside-industry angles, and ethics checks.",
   "author": "ringofai",
   "repository": "https://github.com/ringofai/marketing-prism",
   "license": "MIT",
