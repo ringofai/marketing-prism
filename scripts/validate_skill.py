@@ -65,12 +65,35 @@ def check_json_files() -> list[str]:
     return errors
 
 
+def check_assets_and_scripts() -> list[str]:
+    errors: list[str] = []
+    import xml.etree.ElementTree as ET
+    svgs = sorted((ROOT / "assets").glob("*.svg"))
+    if not svgs:
+        errors.append("Missing SVG visual assets in assets/.")
+    for svg in svgs:
+        try:
+            ET.parse(svg)
+        except ET.ParseError as exc:
+            errors.append(f"Invalid SVG XML in {svg.relative_to(ROOT)}: {exc}")
+    rc_card = subprocess.call(
+        [sys.executable, str(ROOT / "scripts/render_card.py"), "--demo", "-o", "/tmp/mp-demo-card.html"],
+        stdout=subprocess.DEVNULL,
+    )
+    if rc_card != 0:
+        errors.append("scripts/render_card.py --demo failed.")
+    else:
+        pathlib.Path("/tmp/mp-demo-card.html").unlink(missing_ok=True)
+    return errors
+
+
 def main() -> int:
     errors = []
     errors.extend(check_frontmatter())
     link_count, link_errors = check_relative_links()
     errors.extend(link_errors)
     errors.extend(check_json_files())
+    errors.extend(check_assets_and_scripts())
 
     rc = subprocess.call([sys.executable, str(ROOT / "scripts/token_budget.py")])
     if rc != 0:

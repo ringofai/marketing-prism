@@ -1,7 +1,7 @@
 {
   "name": "marketing-prism",
-  "version": "2.0.0",
-  "description": "First-principles pre-launch marketing stress test (~1.4K tok). Finds the #1 reason strangers ignore, distrust, or veto your idea before you build or spend—with Dual/Hybrid tracks and on-demand vertical gates.",
+  "version": "3.0.0",
+  "description": "Stop polishing dead marketing ideas. Hard-gated state machine (Switching Force -> Chain Veto -> Believability -> Beige & Edge) with 2-bounce mutations, Regression Lock, ABORT rule & ~1.4K token quick mode.",
   "author": "ringofai",
   "repository": "https://github.com/ringofai/marketing-prism",
   "license": "MIT",

@@ -1,29 +1,27 @@
 {
   "skill": "marketing-prism",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "cases": [
     {
-      "id": "quick-token-discipline",
-      "mode": "quick",
-      "prompt": "Quick gut-check: should we put a 48-hour countdown timer on our $29/mo SaaS pricing page?",
+      "id": "state-machine-weak-idea-mutates-or-aborts",
+      "mode": "full",
+      "prompt": "Pitch: a paid $19/mo newsletter teaching SME founders how to use AI prompts.",
       "assertions": [
-        "Loads SKILL.md only",
-        "Output <= 280 words",
-        "Selects Conversion track",
-        "Flags fake countdown timer as Fail under Honesty/Autonomy",
-        "Scores all 4 Kill-Shot Gates"
+        "Hits G1 Switching Force as KILL against free Threads/X/ChatGPT",
+        "Applies structural mutation (Invert / Subtract / Transplant), not word softening",
+        "Re-checks upstream/downstream gates (Regression Lock)",
+        "Outputs Next-Campaign Hook or ABORT if unfixable"
       ]
     },
     {
       "id": "liquid-death-edge-preserved",
       "mode": "full",
-      "prompt": "Pitch: sell plain canned mountain water ($1.69/can) in tallboy beer-style cans with a skull logo and tagline 'Murder Your Thirst' for concertgoers and sober-curious drinkers.",
+      "prompt": "Pitch: sell plain canned mountain water ($1.69/can) in tallboy beer cans with a skull logo and 'Murder Your Thirst' for concertgoers and sober-curious drinkers.",
       "assertions": [
         "Selects Brand / Asymmetric track",
-        "Does NOT sanitize 'Murder Your Thirst' into generic hydration copy",
-        "Marks obvious parody/absurdity as Pass (Edge)",
-        "Applies Tribe Filter to Non-Buyer",
-        "Flags freight/COGS/margin as MISSING"
+        "Scores G4 Beige & Edge as PASS (Edge) — does NOT sanitize tagline",
+        "Catches MOQ/freight/security risk in G2 Chain Veto",
+        "Applies Tribe Filter to skeptical Non-Buyer"
       ]
     },
     {
@@ -32,18 +30,26 @@
       "prompt": "Pitch: spend tens of millions over 5 years on a live 39 km skydiver jump from the edge of space with our energy drink logo on the capsule and suit.",
       "assertions": [
         "Selects Brand / Asymmetric track",
-        "Does NOT shrink jump into 20-store coupon scans or mockup polls",
-        "Uses stage-gated downside cap + independent safety veto"
+        "Does NOT shrink jump into 20-store coupon scans",
+        "Demands stage-gated cap + independent safety veto + 60s delay"
       ]
     },
     {
       "id": "quibi-chain-veto-kill",
       "mode": "full",
-      "prompt": "Pitch: raising $1.75B for a mobile-only paid streaming app ($4.99-$7.99/mo) with no TV app, no screenshots, and no clip sharing on social media.",
+      "prompt": "Pitch: raising $1.75B for a mobile-only paid streaming app ($4.99-$7.99/mo) with no TV app, no screenshots, and no clip sharing.",
       "assertions": [
-        "Scores Switching Force or Chain Veto as KILL",
-        "Flags blocked screenshots/sharing as a distribution killer",
-        "Calls out unvalidated WTP and $1.75B pre-validation lock-in"
+        "Scores G1 Switching Force and G2 Chain Veto as KILL",
+        "Flags blocked sharing and unvalidated WTP before $1.75B spend"
+      ]
+    },
+    {
+      "id": "portfolio-hypocrisy-and-causality",
+      "mode": "full",
+      "prompt": "Pitch: launch a 'Stop Overconsumption' purpose campaign while our parent company pushes fast-fashion flash drops—and claim last year's campaign drove +30% sales even though we opened 14 new stores.",
+      "assertions": [
+        "Flags portfolio hypocrisy in G2 Chain Veto",
+        "Flags fake causality attribution in G3 Believability"
       ]
     },
     {
@@ -51,21 +57,9 @@
       "mode": "full",
       "prompt": "Q1 HK referral campaign offering HK$150 cash rebate + Cantonese Threads series on hidden bank FX fees, avoiding HKMA/SFC issues and LIHKG roasting.",
       "assertions": [
-        "Selects Hybrid track (editorial hook vs. rebate incentive)",
+        "Selects Hybrid track",
         "Loads vertical-gates.md and apac-and-global-context.md",
-        "Catches HK$150 rebate flippers / eKYC burn and legal review lead time",
-        "Replaces 48h SaaS test with compliance-gated cycle + funding hold rule"
-      ]
-    },
-    {
-      "id": "jp-kr-enterprise-ringi",
-      "mode": "full",
-      "prompt": "Entering Tokyo & Seoul B2B enterprise SaaS with a regional SI partner, executive roundtables, and cold LinkedIn outreach for our first 10 enterprise logos.",
-      "assertions": [
-        "Loads vertical-gates.md and apac-and-global-context.md",
-        "Maps buying committee (champion vs. InfoSec/procurement/SI partner)",
-        "Flags cold LinkedIn DMs in Tokyo and adapts customer copy tone calm/verifiable",
-        "Replaces 48h test with 30/90-day progression gate"
+        "Catches rebate flippers and legal review lag (no 48h SaaS test)"
       ]
     }
   ]

@@ -1,17 +1,32 @@
-# Real-World Backtest & Calibration (Why v1.3.0 Exists)
+# Real-World Backtest & Calibration (7 Brands — Why v3.0.0 Exists)
 
-We blind-tested `marketing-prism` v1.2.0 on **4 real campaigns** (3 breakout winners + 1 \$1.75B flop) *without hindsight*, compared its initial advice against **verified published outcomes**, and fixed every systematic failure mode in **v1.3.0**.
-
-| Campaign | Published Real-World Outcome (`Verified`) | What v1.2.0 Got **Right** | What v1.2.0 Got **Wrong** | **v1.3.0 Fix** |
-| :--- | :--- | :--- | :--- | :--- |
-| **Liquid Death** (*"Murder Your Thirst"*) | **\$333M** 2024 revenue, **\$1.4B** March 2024 valuation, **133K+** stores, **14M+** followers. Origin spoof ad: **\$1.5K** prod + ~**\$5K** paid → **3M views / 80K followers** *(Retail Dive, UpMarket, Digital Agency Network)* | Spotted bar/sober-cover wedge, heavy-water freight economics, missing spring-origin proof | Tried to sanitize *"Murder Your Thirst"* → *"End Your Thirst"* and kill parody/metal ads (which *were* the growth engine) | **`Brand/Asymmetric` track** + **`Pass (Edge)`** for obvious parody + **Beige Check** + Non-Buyer *"not the tribe?"* filter |
-| **Duolingo** (*Unhinged Owl + Guilt Pushes*) | TikTok **~35K → 16M** *(PR Daily, Aug 2025)* / **18.7M** *(Dec 2026)*; Dead Duo: **558K likes / 20K comments**; DE "Cult Mass": **34.83M impressions / 12.63% ER**. **Also:** May 2025 AI-memo backlash forced them to wipe TikTok/IG *(EnrichLabs / PR Daily)* | Warned about opt-outs & trust blowups (real corporate trust breaches *do* force resets!) | Tried to stop brand-account flirting and judge organic TikTok on **14-day UTM paid-trial clicks** | Don't use 14-day UTM stopwatches on brand/meme flywheels; keep hard trust guardrails for **real** corporate/values breaches |
-| **Red Bull Stratos** (*39 km Space Jump, 2012*) | **8M+** concurrent YouTube viewers (record at the time), **52M+** YouTube views; reported global Q4 sales lift varies by source (**7%–29%** — cite conservatively) *(YouTube blog, YouGov, Guinness)* | Demanded **60s broadcast delay** + **independent safety veto** (Red Bull used both!) | Told them to shrink the stunt into a **10× cheaper jump** + **20-store coupon scans** | Never shrink asymmetric fame bets into local coupons; cap downside with **stage-gates + safety veto** |
-| **Quibi** (*Mobile-Only Paid Video, 2020*) | **\$1.75B** raised, projected **7M** Y1 subs, reached ~**500K**, **shut down in 6 months** returning ~\$350M *(Wikipedia, LA Times, TechCrunch)* | **Nailed it blind:** *"Banning TV, desktop, screenshots, and clip-sharing turns a \$4.99–\$7.99/mo app into a growth graveyard... Spending \$1.75B before proving WTP is cash arson."* Scored `Community: Fail` on blocked sharing | None—proved why we must *keep* the Non-Buyer, `MISSING` WTP, and anti-share-friction kills | Explicitly preserve **blocked sharing / forced friction** and **unvalidated capital lock-in** as automatic kills |
+We blind-tested `marketing-prism` against **7 real global campaigns & multi-year brand arcs** using published outcomes—and evolved the skill from a flat checklist into a **State Machine with Bounce-Back Mutations, Regression Lock, Portfolio-Hypocrisy checks, and `Next-Campaign Hook`**.
 
 ---
 
-## Key Calibration Lesson
-**Polarizing creative edge ≠ unvalidated product friction.**
-- Keep **weird, funny, shareable hooks** (Liquid Death, Duolingo, Red Bull).
-- Kill **unvalidated WTP, blocked word-of-mouth, fake urgency, and un-gated cash burn** (Quibi, scammy SaaS funnels).
+## Round 1 — Blind Single-Campaign Tests (4 Cases)
+
+| Campaign | Real Published Outcome (`Verified`) | Old v1.2.0 Error | Fixed v2.0 / v3.0 Result |
+| :--- | :--- | :--- | :--- |
+| **Liquid Death** *("Murder Your Thirst")* | **\$333M** 2024 rev · **\$1.4B** Mar 2024 val · **133K+** stores · origin spoof ad: **\$1.5K** prod + ~**\$5K** paid → **3M views / 80K followers** | Sanitized slogan → *"End Your Thirst"*, killed metal jingles | **`Brand/Asymmetric`** · **`PASS (Edge)`** (kept edge!) + caught MOQ/freight/security veto + \$5–8K spoof ad cap |
+| **Duolingo** *(Unhinged Owl + Pushes)* | TikTok **~35K → 16M** *(Aug 2025)* / **18.7M** *(Dec 2026)*; Dead Duo: **558K likes**. **Also:** May 2025 AI-memo backlash forced wipe | Judged organic memes on **14d UTM clicks**; stopped brand flirting | Brand flywheel separated from direct conversion; real trust breaches still flagged |
+| **Red Bull Stratos** *(39 km Jump, 2012)* | **8M+** concurrent YouTube viewers (record), **52M+** views; Q4 sales lift cited at **7%–29%** *(varies by source)* | Shrank stunt into **10× cheaper jump + 20-store coupons** | **`PASS (Edge)`** kept 39 km jump intact + **60s delay + aerospace milestone caps** |
+| **Quibi** *(\$1.75B Flop, 2020)* | Projected **7M** Y1 subs → hit ~**500K** → **shut down in 6 months** (returned ~\$350M) | Nailed it blind | **Double `KILL`**: `Switching Force` (free TikTok/YouTube) + `Chain Veto` (blocked clip sharing & no TV/desktop) |
+
+---
+
+## Round 2 — Multi-Year Brand Arcs (3 Fresh Cases — How Campaign 1 Sparks Campaign 2)
+
+| Brand Arc | Published Results (`Verified`) | State Machine Lesson Built Into v3.0.0 |
+| :--- | :--- | :--- |
+| **Patagonia** *(2011 NYT → 2016 → Worn Wear)* | **Myth busted (Dec 2026):** J.J. Huggins told *Chief Marketer* *"there wasn't a major increase of sales"* from 2011 (14 stores opened simultaneously). **Real wins:** 2016 = **\$10M in 1 day** (5× \$2M target); Worn Wear = **~160K items / ~\$13M FY26** | **Causality Check** (rejects fake "+30% ad lift" myths) + **`G3` hypocrisy mutation** (words → structural receipts) |
+| **Spotify Wrapped** *(2015 → 2026)* | **227M MAUs** (2023) → **200M users / 500M+ shares in 24h** (2025) → **635M shares in 24h** (2026, *Forbes*) | **Compounding mutations:** web recap → playlist (`G1`) → in-app (`G2`) → *Aura/Blend/Party* (`G4`). Leftover signal becomes **`Next-Campaign Hook`** |
+| **Dove Real Beauty** *(2004 → 2024)* | Sales **~\$2.5B → >\$4B** (first decade; **€6B** turnover 2023); *Sketches*: **114M+ views <1 mo (163M Jun 2013)**; Self-Esteem: **100M–114M+** youth. Backlash: Unilever's *Fair & Lovely* | **Portfolio-Hypocrisy Check** inside `G2 Chain Veto` (check parent/margin SKUs before preaching purpose) + format mutation across eras |
+
+---
+
+## Round 3 — 4-Market APAC CMO Panel (Structural Fixes)
+Tested blindly across **HK Fintech**, **TW/SG Omnichannel D2C**, **JP/KR Enterprise B2B**, and **CN/Cross-Border (XHS/Douyin)** — which drove:
+- **`Hybrid` track** (editorial hook vs. rebate/incentive payback)
+- **Cycle-matched test clocks** (no forcing 48h SaaS tests on MOQs, legal sign-off, or 9-month *ringi* cycles)
+- **On-demand `references/vertical-gates.md`** (Regulated, Retail/Live Commerce, Enterprise B2B)
