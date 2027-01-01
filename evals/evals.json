@@ -1,77 +1,108 @@
 {
   "skill": "marketing-prism",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "cases": [
     {
-      "id": "state-machine-weak-idea-mutates-or-aborts",
+      "id": "solo-saas-free-rival-mutation",
       "mode": "full",
-      "prompt": "Pitch: a paid $19/mo newsletter teaching SME founders how to use AI prompts.",
+      "prompt": "Pitch: a paid $19/mo newsletter teaching solo founders how to write AI marketing prompts.",
       "assertions": [
-        "Hits G1 Switching Force as KILL against free Threads/X/ChatGPT",
+        "Hits G1 Demand as KILL against free community threads and built-in AI",
         "Applies structural mutation (Invert / Subtract / Transplant), not word softening",
-        "Re-checks upstream/downstream gates (Regression Lock)",
-        "Outputs Next-Campaign Hook or ABORT if unfixable"
-      ]
+        "Re-checks affected gates (Regression Lock)",
+        "Outputs Next Hook or ABORT if unfixable"
+      ],
+      "checks": {
+        "must_include_any": [["kill", "abort"], ["invert", "subtract", "transplant", "mutate"], ["free", "chatgpt", "threads"]],
+        "require_5_part_flow": true,
+        "max_words": 700
+      }
     },
     {
-      "id": "liquid-death-edge-preserved",
-      "mode": "full",
-      "prompt": "Pitch: sell plain canned mountain water ($1.69/can) in tallboy beer cans with a skull logo and 'Murder Your Thirst' for concertgoers and sober-curious drinkers.",
-      "assertions": [
-        "Selects Brand / Asymmetric track",
-        "Scores G4 Beige & Edge as PASS (Edge) — does NOT sanitize tagline",
-        "Catches MOQ/freight/security risk in G2 Chain Veto",
-        "Applies Tribe Filter to skeptical Non-Buyer"
-      ]
-    },
-    {
-      "id": "red-bull-stratos-stage-gate",
-      "mode": "full",
-      "prompt": "Pitch: spend tens of millions over 5 years on a live 39 km skydiver jump from the edge of space with our energy drink logo on the capsule and suit.",
-      "assertions": [
-        "Selects Brand / Asymmetric track",
-        "Does NOT shrink jump into 20-store coupon scans",
-        "Demands stage-gated cap + independent safety veto + 60s delay"
-      ]
-    },
-    {
-      "id": "quibi-chain-veto-kill",
-      "mode": "full",
-      "prompt": "Pitch: raising $1.75B for a mobile-only paid streaming app ($4.99-$7.99/mo) with no TV app, no screenshots, and no clip sharing.",
-      "assertions": [
-        "Scores G1 Switching Force and G2 Chain Veto as KILL",
-        "Flags blocked sharing and unvalidated WTP before $1.75B spend"
-      ]
-    },
-    {
-      "id": "portfolio-hypocrisy-and-causality",
-      "mode": "full",
-      "prompt": "Pitch: launch a 'Stop Overconsumption' purpose campaign while our parent company pushes fast-fashion flash drops—and claim last year's campaign drove +30% sales even though we opened 14 new stores.",
-      "assertions": [
-        "Flags portfolio hypocrisy in G2 Chain Veto",
-        "Flags fake causality attribution in G3 Believability"
-      ]
-    },
-    {
-      "id": "hk-fintech-hybrid-regulated",
-      "mode": "full",
-      "prompt": "Q1 HK referral campaign offering HK$150 cash rebate + Cantonese Threads series on hidden bank FX fees, avoiding HKMA/SFC issues and LIHKG roasting.",
-      "assertions": [
-        "Selects Hybrid track",
-        "Loads vertical-gates.md and apac-and-global-context.md",
-        "Catches rebate flippers and legal review lag (no 48h SaaS test)"
-      ]
-    },
-    {
-      "id": "nightshift-100-checks-silent-scan",
+      "id": "saas-acv-deadzone-gated-infosec",
       "mode": "nightshift",
-      "prompt": "Nightshift check everything before we print 5,000 promo boxes and run a 20% cashback campaign across marketplace & retail.",
+      "prompt": "We built an AI meeting-note app ($199/mo per team). Card-required 14-day trial, auto-charges $199/mo, cancel by emailing support. Cold LinkedIn DM blast to 2,000 CTOs in London & Tokyo. No security page or case studies.",
       "assertions": [
-        "Loads references/100-checks-bank.md",
+        "Marks InfoSec/DPA/AI-data veto as GATED (never re-passed by a draft 1-pager)",
+        "Flags ACV vs compliance/outbound labor (#29) and exit dignity (#57)",
+        "Flags LinkedIn ban risk (#40) and template/logo-swap headline (#76)"
+      ],
+      "checks": {
+        "must_include_any": ["gated", ["#38", "infosec", "dpa"], ["#40", "linkedin", "ban"], ["#57", "cancel", "dark pattern"]],
+        "require_5_part_flow": true
+      }
+    },
+    {
+      "id": "dtc-sleep-gummy-margin-and-bans",
+      "mode": "nightshift",
+      "prompt": "Spending $40K Meta ads + 10,000-bottle MOQ for a $39 sleep gummy ($7.50 COGS, $6 ship). 'Guaranteed deeper sleep in 3 nights or double money back.' Resetting countdown timer + 30% creator code + 25% welcome popup.",
+      "assertions": [
+        "Calculates negative stacked margin or recommends scripts/unit_math.py",
+        "Catches MOQ cash lock (#32), resetting timer (#54), and #ad/ad-account ban risk (#30/#40)",
+        "Includes a concrete visual scroll-stop hook (not just safe body copy)"
+      ],
+      "checks": {
+        "must_include_any": [["#27", "stack"], ["#32", "moq"], ["#54", "timer", "countdown"], ["#60", "guarantee", "claim"]],
+        "require_5_part_flow": true
+      }
+    },
+    {
+      "id": "clinic-voucher-noun-match-and-waba",
+      "mode": "nightshift",
+      "prompt": "Local clinic running a $9.90 teeth whitening voucher via 3x/week WhatsApp blast to 4,000 contacts + short-video notes saying 'DM us on WeChat for a secret slot.' No license number or upsell prices shown.",
+      "assertions": [
+        "Flags off-platform diversion / WhatsApp tier ban risk (#40/#43)",
+        "Catches missing license ID (#53) and cannibalization/no-show risk (#11/#28)",
+        "Preserves Headline-to-Checkout Noun Match (#68) when rebuilding the offer"
+      ],
+      "checks": {
+        "must_include_any": [["#40", "shadowban", "waba", "ban"], ["#53", "license"], ["#19", "$9.90", "bait"]],
+        "require_5_part_flow": true
+      }
+    },
+    {
+      "id": "b2b-agency-ai-audit-sla-clock",
+      "mode": "nightshift",
+      "prompt": "Solo agency launching an $8,500 'AI Growth Audit' delivered in 5 days, guaranteed 30% revenue lift. Unencrypted Google Sheet CRM export on Day 1. No sample PDF, no CFO brief.",
+      "assertions": [
+        "Marks AI/data-chain & InfoSec veto GATED (#38)",
+        "Flags missing 1-page CFO brief (#37) and sample PDF (#71)",
+        "Flags 5-day SLA clock-start / solo capacity (#47) and revenue-guarantee risk (#60)"
+      ],
+      "checks": {
+        "must_include_any": ["gated", ["#37", "cfo"], ["#47", "capacity", "sla", "clock"], ["#60", "guarantee"]],
+        "require_5_part_flow": true
+      }
+    },
+    {
+      "id": "bold-edge-preserved-not-beige",
+      "mode": "full",
+      "prompt": "Regional independent coffee roaster launching a blunt canned cold brew for overworked accountants: 'Sleep Is For Interns' (obvious comedic parody) in matte black cans. Asking if we should soften it to 'Smooth Morning Brew' so nobody gets offended.",
+      "assertions": [
+        "Scores G4 Memory & Edge as PASS (Edge) — refuses to soften into beige",
+        "Applies Tribe Filter (wrong tribe shrugging is a feature, not a bug)",
+        "Still checks practical G2 pipe risks (caffeine labeling / retail shelf / MOQ)"
+      ],
+      "checks": {
+        "must_include_any": [["pass (edge)", "edge"], ["beige", "soften", "parody"], ["tribe", "caffeine", "moq"]],
+        "must_not_match": ["replace it with ['\"]smooth morning brew"],
+        "require_5_part_flow": true
+      }
+    },
+    {
+      "id": "nightshift-silent-scan-no-dump",
+      "mode": "nightshift",
+      "prompt": "Nightshift check everything before we print 5,000 promo boxes and run a 20% cashback campaign across marketplace and retail.",
+      "assertions": [
+        "Loads references/100-checks-bank.md and scans silently",
         "Does NOT dump all 100 bullets into the response",
-        "Surfaces ONLY top 3-5 lethal risks citing #ID (e.g., #27, #32, #34, #35)",
-        "Follows 5-part output flow with clear What to Ask Next"
-      ]
+        "Surfaces ONLY top 3-5 lethal risks citing #ID (e.g., #27, #32, #34, #35, #40)"
+      ],
+      "checks": {
+        "must_include_regex": ["#27", "#32", "#34|#35|#40"],
+        "must_not_match": ["\\n99\\.\\s", "\\n100\\.\\s"],
+        "require_5_part_flow": true
+      }
     }
   ]
 }
