@@ -1,7 +1,7 @@
 {
   "name": "marketing-prism",
-  "version": "1.2.0",
-  "description": "Stop AI from politely blessing weak marketing ideas. Token-efficient (~1.2K tokens) pre-launch stress test with a reluctant non-buyer, blunt critiques, outside-industry angles, and ethics checks.",
+  "version": "1.3.0",
+  "description": "Stop AI from politely blessing weak marketing ideas—or turning bold ones beige. Token-light (~1.3K tok) Dual-Track stress test (Conversion vs. Brand/Asymmetric) calibrated on real campaigns.",
   "author": {
     "name": "ringofai",
     "url": "https://github.com/ringofai"

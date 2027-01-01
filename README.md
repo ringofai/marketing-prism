@@ -1,13 +1,15 @@
 # Marketing Prism
 
 [![Validate Skill](https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg)](https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml)
-[![Version](https://img.shields.io/badge/version-1.2.0-blue)](https://github.com/ringofai/marketing-prism/releases)
+[![Version](https://img.shields.io/badge/version-1.3.0-blue)](https://github.com/ringofai/marketing-prism/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
-[![Token Budget](https://img.shields.io/badge/quick_mode-~1.2K_input_tokens-brightgreen)](#token-efficiency-built-for-repeat-use)
+[![Token Budget](https://img.shields.io/badge/quick_mode-~1.3K_input_tokens-brightgreen)](#token-efficiency-built-for-repeat-use)
 
-**Stop letting AI tell you a weak marketing idea is "great."**
+**Stop letting AI tell you a weak marketing idea is "great"—or turn a bold one beige.**
 
-Run your launch, pricing, positioning, or draft past a **reluctant non-buyer ("13th Chair")**, blunt critique, ethics check, and outside-industry angle *before* you spend money—in **~1.2K input tokens**.
+Run your launch, pricing, positioning, or draft past a **reluctant non-buyer ("13th Chair")**, blunt critique, ethics check, and outside-industry angle *before* you spend money. **Dual-Track** (`Conversion` vs. `Brand/Asymmetric`) so it kills Quibi-style waste without ruining Liquid Death-style edge.
+
+> Backtested blind on **Liquid Death, Duolingo, Red Bull Stratos, and Quibi** — see [Real-World Backtest & Calibration](./docs/real-world-backtest.md).
 
 ---
 

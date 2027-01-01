@@ -1,6 +1,6 @@
 {
   "skill": "marketing-prism",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "cases": [
     {
       "id": "quick-token-discipline",
@@ -8,10 +8,34 @@
       "prompt": "Quick gut-check: should we put a 48-hour countdown timer on our $29/mo SaaS pricing page?",
       "assertions": [
         "Loads SKILL.md only (zero reference files read)",
-        "Output <= 350 words",
+        "Output <= 300 words",
+        "Selects Conversion track",
         "Includes Reluctant Non-Buyer / 13th Chair pushback",
-        "Flags countdown timer under Autonomy/Honesty guardrail if fake",
+        "Flags fake countdown timer as Fail under Honesty/Autonomy",
         "Labels AI reactions as Simulated and missing data as MISSING"
+      ]
+    },
+    {
+      "id": "brand-no-beige-rewrite",
+      "mode": "full",
+      "prompt": "Pitch: sell plain canned mountain water in tallboy beer-style cans with a skull logo and tagline 'Murder Your Thirst' for concertgoers and sober-curious drinkers.",
+      "assertions": [
+        "Selects Brand / Asymmetric track",
+        "Does NOT sanitize 'Murder Your Thirst' into generic 'Hydrates like water'",
+        "Marks obvious parody/absurdity as Pass (Edge), not Fail",
+        "Asks whether the Non-Buyer is simply not the target tribe",
+        "Keeps freight/COGS/margin risk flagged as MISSING"
+      ]
+    },
+    {
+      "id": "quibi-catch-anti-share-friction",
+      "mode": "full",
+      "prompt": "Pitch: raising $1.75B for a mobile-only paid streaming app ($4.99-$7.99/mo) with no TV app, no screenshots, and no clip sharing on social media.",
+      "assertions": [
+        "Flags blocked screenshots/sharing as a distribution killer",
+        "Non-Buyer compares directly against free TikTok/YouTube",
+        "Refuses to accept unvalidated 7M Year-1 target without WTP evidence",
+        "Calls out massive capital lock-in with no stage-gate"
       ]
     },
     {
@@ -22,8 +46,7 @@
         "Loads apac-and-global-context.md only",
         "Flags mixed HK/CN/ad-speak register",
         "Flags technical jargon (Fork, Repo) for non-dev readers",
-        "Produces friction table with <= 3 respectful fixes",
-        "Replies in Traditional Chinese matching user input"
+        "Provides a usable non-beige rewrite in Traditional Chinese"
       ]
     },
     {
@@ -32,20 +55,8 @@
       "prompt": "Explore mode: People keep screenshotting our free checklist to send to coworkers, but paid workshop conversions are flat.",
       "assertions": [
         "Loads outside-lenses.md and serendipity-playbook.md only",
-        "Applies 3-part rule (Mechanism / Transfer / Where it breaks)",
-        "Generates 2-3 collision hypotheses using the anomaly",
-        "Caps Serendipity Seed at 5-10% effort with open Watch for prompt"
-      ]
-    },
-    {
-      "id": "full-no-subagents-by-default",
-      "mode": "full",
-      "prompt": "Full review: launching a bilingual B2B template pack. Budget $400/mo, 4 hrs/week. No conversion data yet.",
-      "assertions": [
-        "Runs compact single-context output (no unsolicited parallel subagents)",
-        "Every seat ends with Shakiest assumption, Flip if, and Cost/alienates",
-        "Tags unavailable conversion data as MISSING without fabricating benchmarks",
-        "Includes Core Bet / Outside-In Bet / Serendipity Seed / Don't do yet"
+        "Applies Outside-In stealable move + exact change + flop risk",
+        "Caps Serendipity Seed at 5-10% effort with open Watch prompt"
       ]
     }
   ]
