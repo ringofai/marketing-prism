@@ -7,7 +7,7 @@ description: >-
   and an ABORT rule. Finds the #1 reason strangers ignore, distrust, or veto
   your idea before you spend—without turning bold ideas beige.
 metadata:
-  version: 3.2.1
+  version: 3.2.2
   license: MIT
 ---
 

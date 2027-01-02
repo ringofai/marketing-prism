@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml"><img src="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg" alt="Validate Skill"></a>
-  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.2.1-11110F" alt="Version 3.2.1"></a>
+  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.2.2-11110F" alt="Version 3.2.2"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F6B43" alt="MIT License"></a>
   <a href="#token-efficiency-input--output-honesty"><img src="https://img.shields.io/badge/quick_mode-~1.3K_in_%2F_~1.7K_total_tok-C9301A" alt="Token Budget"></a>
 </p>
@@ -112,7 +112,7 @@ Also compatible with **OpenClaw**, **GitHub Copilot**, **Windsurf**, and **OpenC
 /plugin marketplace add ringofai/marketing-prism
 /plugin install marketing-prism@ringofai
 ```
-No terminal? Download **[marketing-prism-v3.2.1.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v3.2.1.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)). For **Claude Projects / Custom GPTs**, unzip and upload `SKILL.md` plus whichever `references/*.md` files you need (`100-checks-bank.md` recommended).
+No terminal? Download **[marketing-prism-v3.2.2.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v3.2.2.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)). For **Claude Projects / Custom GPTs**, unzip and upload `SKILL.md` plus whichever `references/*.md` files you need (`100-checks-bank.md` recommended).
 
 ---
 
