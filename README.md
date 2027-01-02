@@ -10,26 +10,24 @@
 </p>
 
 <p align="center">
-  <strong>Most AI cheers on bad marketing ideas. Ours kills them first.</strong>
+  <strong>Most AI cheers on bad marketing ideas. Ours kills them first.</strong><br>
+  Stress-test launches, pricing, and pitches with 100 silent checks and 0-token math in ~1.1K tokens.
 </p>
 
-**Marketing Prism** is an open-source AI agent skill that acts like a blunt, sleepless senior partner right before you spend money, print stock, or hit send.
+```bash
+npx skills add ringofai/marketing-prism
+```
 
-Ask a normal AI chat *"is this launch good?"* and it polishes the copy on a broken idea. **Marketing Prism** thinks in layers—fast when an idea is strong, ruthless the moment something breaks:
+<p align="center">
+  <a href="#install-any-major-agent">All install options (Cursor · Gemini CLI · Antigravity · Codex · ZIP) →</a>
+</p>
+
+Ask a normal AI chat *"is this launch good?"* and it polishes the copy on a broken idea. **Marketing Prism** is an open-source AI agent skill that thinks in layers—fast when an idea is strong, ruthless the moment something breaks:
 
 1. **Simple on the surface, deep underneath.** It runs every idea through **4 plain questions in exact order** (*Will they care? Who says no? Do they buy it? Will it stick?*). Underneath sit **100 real-world checks**—covering margin bleed, discount stacking, MOQ lock-ins, legal & InfoSec vetoes, platform bans, fake scarcity, and creative fatigue—loaded silently so good ideas sail through in **~1.1K input tokens** without clutter.
 2. **Fixes the structure instead of softening the words.** When a step fails, it rebuilds the offer, pricing, or channel—then **re-checks earlier steps** so fixing trust never kills demand or turns sharp copy boring. Real legal, privacy, or ad-law blockers stay honestly marked **`GATED`** until real proof exists. Two failed rebuilds? It tells you to **walk away (`ABORT`)** and save your budget.
 3. **Runs real P&L math at zero token cost.** Built-in local calculators compute contribution margin (`CM1 → CM2`), stacked-discount losses, subscription payback, MOQ cash lock, and realistic A/B test duration—so you never gamble on guessed `% lift` claims or underpowered 48-hour tests.
 4. **Protects what makes your brand unforgettable.** Obvious humor and bold angles stay intact, generic "logo-swap" copy gets thrown out, and every conversion rewrite ships with a concrete mobile visual hook. Missing data stays **`MISSING`**. AI reactions stay **`Simulated`**.
-
-> **Install it once. Never launch blind again.**
-> A loose chat prompt forgets your rules, skips the 100 checks, and guesses the math. Install **Marketing Prism** into your AI agent in 10 seconds—and keep a sharp, token-light marketing second brain ready before every launch, price change, or pitch.
->
-> ```bash
-> npx skills add ringofai/marketing-prism
-> ```
->
-> **[See all agent installs (Cursor · Gemini CLI · Antigravity · Codex · ZIP) →](#install-any-major-agent)**
 
 ---
 
@@ -158,3 +156,7 @@ python3 scripts/log_decision.py --title "my-launch" --mode nightshift
 ## Contributing & License
 Pull requests welcome—especially regional nuance packs, vertical checks, and **unfamous** eval cases. See [CONTRIBUTING.md](./CONTRIBUTING.md).
 **MIT License** — use, fork, and ship freely.
+
+---
+
+If Marketing Prism saves you from one bad launch or wasted budget, please consider giving the repo a **⭐ Star** so more founders and marketers can find it.
