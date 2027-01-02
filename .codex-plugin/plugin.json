@@ -1,7 +1,7 @@
 {
   "name": "marketing-prism",
   "version": "3.2.3",
-  "description": "Most AI cheers on bad ideas. Ours kills them first. AI agent skill that stress-tests launches, pricing & pitches with 4 hard gates, 100 silent checks, 0-token P&L math, GATED compliance & an ABORT rule—keeping bold ideas bold in ~1.1K input tokens. Install once before your next launch.",
+  "description": "Stop AI from cheering on bad marketing ideas. Stress-test launches, pricing, and pitches with 100 silent checks and 0-token math in ~1.1K tokens. Free skill.",
   "author": "ringofai",
   "repository": "https://github.com/ringofai/marketing-prism",
   "license": "MIT",
