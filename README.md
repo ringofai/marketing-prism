@@ -10,10 +10,26 @@
 </p>
 
 <p align="center">
-  <strong>Most AI cheers on bad ideas. Ours kills them first.</strong><br>
-  <strong>4 hard checks up front. 100 sleepless-night checks &amp; 0-token P&amp;L math underneath.</strong><br>
-  Keep bold edge. Mark real blockers <code>GATED</code>. Walk away from dead launches before you spend.
+  <strong>Most AI cheers on bad marketing ideas. Ours kills them first.</strong>
 </p>
+
+**Marketing Prism** is an open-source AI agent skill that acts like a blunt, sleepless senior partner right before you spend money, print stock, or hit send.
+
+Ask a normal AI chat *"is this launch good?"* and it polishes the copy on a broken idea. **Marketing Prism** thinks in layers—fast when an idea is strong, ruthless the moment something breaks:
+
+1. **Simple on the surface, deep underneath.** It runs every idea through **4 plain questions in exact order** (*Will they care? Who says no? Do they buy it? Will it stick?*). Underneath sit **100 real-world checks**—covering margin bleed, discount stacking, MOQ lock-ins, legal & InfoSec vetoes, platform bans, fake scarcity, and creative fatigue—loaded silently so good ideas sail through in **~1.3K input tokens** without clutter.
+2. **Fixes the structure instead of softening the words.** When a step fails, it rebuilds the offer, pricing, or channel—then **re-checks earlier steps** so fixing trust never kills demand or turns sharp copy boring. Real legal, privacy, or ad-law blockers stay honestly marked **`GATED`** until real proof exists. Two failed rebuilds? It tells you to **walk away (`ABORT`)** and save your budget.
+3. **Runs real P&L math at zero token cost.** Built-in local calculators compute contribution margin (`CM1 → CM2`), stacked-discount losses, subscription payback, MOQ cash lock, and realistic A/B test duration—so you never gamble on guessed `% lift` claims or underpowered 48-hour tests.
+4. **Protects what makes your brand unforgettable.** Obvious humor and bold angles stay intact, generic "logo-swap" copy gets thrown out, and every conversion rewrite ships with a concrete mobile visual hook. Missing data stays **`MISSING`**. AI reactions stay **`Simulated`**.
+
+> **Install it once. Never launch blind again.**
+> A loose chat prompt forgets your rules, skips the 100 checks, and guesses the math. Install **Marketing Prism** into your AI agent in 10 seconds—and keep a sharp, token-light marketing second brain ready before every launch, price change, or pitch.
+>
+> ```bash
+> npx skills add ringofai/marketing-prism
+> ```
+>
+> **[See all agent installs (Cursor · Gemini CLI · Antigravity · Codex · ZIP) →](#install-any-major-agent)**
 
 ---
 
@@ -61,16 +77,18 @@
   <img src="./assets/workflow-architecture.png" alt="Thinking loop, 100-check bank, and token-power curve." width="100%">
 </p>
 
-*(Good ideas clear fast at ~1.2K input tokens. The [100 sleepless-night checks](./references/100-checks-bank.md) stay silent underneath until something breaks—or you invoke `nightshift`.)*
+*(Good ideas clear fast at ~1.3K input tokens. The [100 sleepless-night checks](./references/100-checks-bank.md) stay silent underneath until something breaks—or you invoke `nightshift`.)*
 
 ---
 
-## What Makes It Worth Installing
+## What It Checks Underneath (100 Real-World Blind Spots)
 
-1. **Rebuilds, gates, or kills — never just comments.** If an idea fails, softer wording is banned. Real compliance/InfoSec/AI-data blockers stay **`GATED`** *(a draft 1-pager never fakes a `PASS`)*. Unfixable ideas hit **`ABORT`** after 2 rebuilds.
-2. **Protects bold taste.** Keeps sharp humor and standout positioning (**`PASS (Edge)`**) while stripping fake scarcity, margin leaks, and generic ad copy—and requires 1 concrete mobile visual hook.
-3. **100 real-world checks underneath (`nightshift`).** Scans demand (`#01–25`), margin/MOQ/bans/DPA/SLA (`#26–50`), proof/noun-match (`#51–75`), and creative edge (`#76–100`) **silently**—surfacing only the top 3–5 `#ID` kills.
-4. **0-token math + hardened evals.** Ships stdlib-only `unit_math.py`, `test_size.py`, and `evals/run_evals.py` (word-boundary regexes, strict `5/5` headings, `max_words` caps on all 7 unfamous launches, and CI-scored examples).
+| Gate | Checks | Examples It Catches Silently |
+| :--- | :---: | :--- |
+| **G1 · Will they care?** | `#01–25` | `$0` free rivals, fake urgency, buyer vs. user mismatch, cannibalization, DIY illusion |
+| **G2 · Who says no?** | `#26–50` | Stacked-discount bleed, MOQ traps, `#ad` & coupon leaks, AI/DPA & Legal vetoes, platform/payment bans, SLA clock bugs |
+| **G3 · Do they buy it?** | `#51–75` | Adjective fluff, fake causality, missing licenses, dark-pattern cancels, ad-to-checkout noun mismatches |
+| **G4 · Will it stick?** | `#76–100` | Logo-swap headlines, missing mobile visual hooks, creative fatigue, beige rewrites, weak next-campaign hooks |
 
 ---
 
