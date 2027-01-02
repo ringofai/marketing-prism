@@ -13,10 +13,12 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 BUDGETS: dict[str, int] = {
-    "SKILL.md": 1450,
-    "references/functional-seats.md": 800,
-    "references/100-checks-bank.md": 2600,
-    "references/vertical-gates.md": 650,
+    "SKILL.md": 1100,
+    "references/functional-seats.md": 550,
+    "references/100-checks-bank.md": 1650,
+    "references/vertical-regulated.md": 250,
+    "references/vertical-retail.md": 250,
+    "references/vertical-b2b.md": 250,
     "references/outside-lenses.md": 600,
     "references/serendipity-playbook.md": 500,
     "references/apac-and-global-context.md": 750,
@@ -33,15 +35,15 @@ MODES: dict[str, list[str]] = {
         "references/serendipity-playbook.md",
     ],
     "full (global)": ["SKILL.md", "references/functional-seats.md"],
-    "full (+vertical)": [
+    "full (+1 vertical)": [
         "SKILL.md",
         "references/functional-seats.md",
-        "references/vertical-gates.md",
+        "references/vertical-b2b.md",
     ],
-    "full (+reg+loc)": [
+    "full (+vert+loc)": [
         "SKILL.md",
         "references/functional-seats.md",
-        "references/vertical-gates.md",
+        "references/vertical-b2b.md",
         "references/apac-and-global-context.md",
     ],
     "nightshift (100q)": [
@@ -52,7 +54,9 @@ MODES: dict[str, list[str]] = {
         "SKILL.md",
         "references/functional-seats.md",
         "references/100-checks-bank.md",
-        "references/vertical-gates.md",
+        "references/vertical-regulated.md",
+        "references/vertical-retail.md",
+        "references/vertical-b2b.md",
         "references/outside-lenses.md",
         "references/serendipity-playbook.md",
         "references/apac-and-global-context.md",

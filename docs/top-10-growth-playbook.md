@@ -12,7 +12,7 @@ Reaching Top 10 (~2,500+ stars) does **not** come from having the longest prompt
 | Lever | Why It Moves Stars & Repeat Use |
 | :--- | :--- |
 | **Own one repeatable weekly habit** | Users star libraries, but they *reuse and recommend* one sharp habit: **Pre-Launch Check** right before hitting publish/send. |
-| **Token cost transparency** | Publishing `~1.3K input tok` + CI-enforced budgets makes developers trust the skill won't drain their quota. |
+| **Token cost transparency** | Publishing `~1.1K input tok` + CI-enforced budgets makes developers trust the skill won't drain their quota. |
 | **Community regional PRs** | Opening `CONTRIBUTING.md` for JP, KR, SEA, EU, and LatAm packs gives global contributors a reason to PR, fork, and share. |
 | **Zero-CLI skill bundle** | Marketers in Claude Desktop / Projects / Custom GPTs can still install the **full skill ZIP** (`SKILL.md` + `references/` + `scripts/`), not a watered-down copy-paste prompt. |
 | **Show *one* jaw-dropping catch** | Nobody shares a README file tree. Everyone shares a 5-slide side-by-side showing an AI catching a fake-urgency or margin-bleed mistake. |
@@ -41,7 +41,7 @@ Submit `https://github.com/ringofai/marketing-prism` to:
 - **Slide 1 (Hook):** *Why I stopped asking AI "review my copy"?* / *Because it's too polite—and burns a pile of tokens.*
 - **Slide 2 (The Problem):** Most AI cheers on weak ideas or gives generic "try stronger CTAs" advice instead of telling you why strangers will ignore or veto your launch.
 - **Slide 3 (Before / After):** Show one real comparison: generic AI (*"Looks great! Add a 48-hour countdown!"*) vs. `marketing-prism` (catches fake scarcity, weak switching force, and jargon wall).
-- **Slide 4 (Token-Light + Deep Bank):** `quick` mode reads 1 file (**~1.3K input tokens**). When you can't sleep, `nightshift` silently scans **100 real-world checks** and shows only the top 3–5 lethal risks.
+- **Slide 4 (Token-Light + Deep Bank):** `quick` mode reads 1 file (**~1.1K input tokens**). When you can't sleep, `nightshift` silently scans **100 real-world checks** and shows only the top 3–5 lethal risks.
 - **Slide 5 (Soft CTA):** Free MIT open-source **agent skill** (not a copy-paste prompt). One-command install via `npx` or download the full skill ZIP for Claude Desktop / Projects. Link in reply.
 
 ### B. LinkedIn / X Launch Post

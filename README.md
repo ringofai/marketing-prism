@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml"><img src="https://github.com/ringofai/marketing-prism/actions/workflows/validate.yml/badge.svg" alt="Validate Skill"></a>
-  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.2.2-11110F" alt="Version 3.2.2"></a>
+  <a href="https://github.com/ringofai/marketing-prism/releases"><img src="https://img.shields.io/badge/version-3.2.3-11110F" alt="Version 3.2.3"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F6B43" alt="MIT License"></a>
-  <a href="#token-efficiency-input--output-honesty"><img src="https://img.shields.io/badge/quick_mode-~1.3K_in_%2F_~1.7K_total_tok-C9301A" alt="Token Budget"></a>
+  <a href="#token-efficiency-input--output-honesty"><img src="https://img.shields.io/badge/quick_mode-~1.1K_in_%2F_~1.5K_total_tok-C9301A" alt="Token Budget"></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 Ask a normal AI chat *"is this launch good?"* and it polishes the copy on a broken idea. **Marketing Prism** thinks in layers—fast when an idea is strong, ruthless the moment something breaks:
 
-1. **Simple on the surface, deep underneath.** It runs every idea through **4 plain questions in exact order** (*Will they care? Who says no? Do they buy it? Will it stick?*). Underneath sit **100 real-world checks**—covering margin bleed, discount stacking, MOQ lock-ins, legal & InfoSec vetoes, platform bans, fake scarcity, and creative fatigue—loaded silently so good ideas sail through in **~1.3K input tokens** without clutter.
+1. **Simple on the surface, deep underneath.** It runs every idea through **4 plain questions in exact order** (*Will they care? Who says no? Do they buy it? Will it stick?*). Underneath sit **100 real-world checks**—covering margin bleed, discount stacking, MOQ lock-ins, legal & InfoSec vetoes, platform bans, fake scarcity, and creative fatigue—loaded silently so good ideas sail through in **~1.1K input tokens** without clutter.
 2. **Fixes the structure instead of softening the words.** When a step fails, it rebuilds the offer, pricing, or channel—then **re-checks earlier steps** so fixing trust never kills demand or turns sharp copy boring. Real legal, privacy, or ad-law blockers stay honestly marked **`GATED`** until real proof exists. Two failed rebuilds? It tells you to **walk away (`ABORT`)** and save your budget.
 3. **Runs real P&L math at zero token cost.** Built-in local calculators compute contribution margin (`CM1 → CM2`), stacked-discount losses, subscription payback, MOQ cash lock, and realistic A/B test duration—so you never gamble on guessed `% lift` claims or underpowered 48-hour tests.
 4. **Protects what makes your brand unforgettable.** Obvious humor and bold angles stay intact, generic "logo-swap" copy gets thrown out, and every conversion rewrite ships with a concrete mobile visual hook. Missing data stays **`MISSING`**. AI reactions stay **`Simulated`**.
@@ -77,7 +77,7 @@ Ask a normal AI chat *"is this launch good?"* and it polishes the copy on a brok
   <img src="./assets/workflow-architecture.png" alt="Thinking loop, 100-check bank, and token-power curve." width="100%">
 </p>
 
-*(Good ideas clear fast at ~1.3K input tokens. The [100 sleepless-night checks](./references/100-checks-bank.md) stay silent underneath until something breaks—or you invoke `nightshift`.)*
+*(Good ideas clear fast at ~1.1K input tokens. The [100 sleepless-night checks](./references/100-checks-bank.md) stay silent underneath until something breaks—or you invoke `nightshift`.)*
 
 ---
 
@@ -112,7 +112,7 @@ Also compatible with **OpenClaw**, **GitHub Copilot**, **Windsurf**, and **OpenC
 /plugin marketplace add ringofai/marketing-prism
 /plugin install marketing-prism@ringofai
 ```
-No terminal? Download **[marketing-prism-v3.2.2.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v3.2.2.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)). For **Claude Projects / Custom GPTs**, unzip and upload `SKILL.md` plus whichever `references/*.md` files you need (`100-checks-bank.md` recommended).
+No terminal? Download **[marketing-prism-v3.2.3.zip](https://github.com/ringofai/marketing-prism/archive/refs/tags/v3.2.3.zip)** (or browse [GitHub Releases](https://github.com/ringofai/marketing-prism/releases)). For **Claude Projects / Custom GPTs**, unzip and upload `SKILL.md` plus whichever `references/*.md` files you need (`100-checks-bank.md` recommended).
 
 ---
 
@@ -122,14 +122,14 @@ CI enforces strict per-file budgets via [scripts/token_budget.py](./scripts/toke
 
 | Mode | Best For | Files Loaded | Input Tok | Typical Output Tok | Typical Total |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **`quick`** | Fast gut-check before send | `SKILL.md` only | **~1.3K** | ~0.4K *(≤280w)* | **~1.7K** |
-| **`audit`** *(EN)* | Draft post, page, screenshot | `SKILL.md` only | **~1.3K** | ~0.5–0.7K | **~1.9K** |
-| **`audit`** *(regional)* | Non-English / local norms | `SKILL.md` + 1 ref | **~1.9K** | ~0.6–0.8K | **~2.6K** |
-| **`explore`** | Stuck, anomalies, fresh angles | `SKILL.md` + 2 refs | **~2.1K** | ~0.7–0.9K | **~2.9K** |
-| **`full`** *(default)* | Real launch, pricing, campaign | `SKILL.md` + 1 ref | **~1.9K** | ~0.8–1.0K *(≤550w)* | **~2.8K** |
-| **`full`** *(+vertical)* | Regulated / Retail / B2B | `SKILL.md` + 2 refs | **~2.5K** | ~0.9–1.0K *(≤550w)* | **~3.4K** |
-| **`nightshift`** | Silent scan of all **100 checks** | `SKILL.md` + `100-checks-bank.md` | **~3.2K** | ~1.2–1.6K | **~4.6K** |
-| **`deep` / `forge`** | One-way door (+ optional critics) | All refs | **~6.4K+** | ~1.5–2.5K | **~8–9K+** |
+| **`quick`** | Fast gut-check before send | `SKILL.md` only | **~1.1K** | ~0.4K *(≤250w)* | **~1.5K** |
+| **`audit`** *(EN)* | Draft post, page, screenshot | `SKILL.md` only | **~1.1K** | ~0.5–0.7K | **~1.7K** |
+| **`audit`** *(regional)* | Non-English / local norms | `SKILL.md` + 1 ref | **~1.8K** | ~0.6–0.8K | **~2.5K** |
+| **`explore`** | Stuck, anomalies, fresh angles | `SKILL.md` + 2 refs | **~1.9K** | ~0.7–0.9K | **~2.7K** |
+| **`full`** *(default)* | Real launch, pricing, campaign | `SKILL.md` + 1 ref | **~1.6K** | ~0.8–1.0K *(≤550w)* | **~2.5K** |
+| **`full`** *(+1 vertical)* | Regulated / Retail / B2B | `SKILL.md` + 2 refs | **~1.8K** | ~0.9–1.0K *(≤550w)* | **~2.7K** |
+| **`nightshift`** | Silent scan of all **100 checks** | `SKILL.md` + `100-checks-bank.md` | **~2.7K** | ~1.2–1.6K | **~4.1K** |
+| **`deep` / `forge`** | One-way door (+ optional critics) | All refs | **~5.7K+** | ~1.5–2.5K | **~7–8K+** |
 
 ## Zero-Token Local Scripts (`scripts/` & `evals/`)
 ```bash
