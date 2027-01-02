@@ -22,6 +22,10 @@ npx skills add ringofai/marketing-prism
   <a href="#install-any-major-agent">All install options (Cursor · Gemini CLI · Antigravity · Codex · ZIP) →</a>
 </p>
 
+<p align="center">
+  <img src="./assets/demo-terminal.gif" alt="Before/After terminal demo: normal AI chat vs Marketing Prism v3.2.3 catching stacked-discount losses with 0-token unit math." width="100%">
+</p>
+
 Ask a normal AI chat *"is this launch good?"* and it polishes the copy on a broken idea. **Marketing Prism** is an open-source AI agent skill that thinks in layers—fast when an idea is strong, ruthless the moment something breaks:
 
 1. **Simple on the surface, deep underneath.** It runs every idea through **4 plain questions in exact order** (*Will they care? Who says no? Do they buy it? Will it stick?*). Underneath sit **100 real-world checks**—covering margin bleed, discount stacking, MOQ lock-ins, legal & InfoSec vetoes, platform bans, fake scarcity, and creative fatigue—loaded silently so good ideas sail through in **~1.1K input tokens** without clutter.
